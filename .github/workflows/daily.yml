@@ -38,9 +38,11 @@ jobs:
       TZ: Asia/Kolkata
       PYTHONIOENCODING: utf-8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main              # always start from the latest data, even if an earlier run just saved
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
@@ -69,5 +71,4 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -q -m "Data $(python -c "import json;print(json.load(open('out/state.json',encoding='utf-8'))['asof'])") ($GITHUB_EVENT_NAME)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
-          exit 1
+          git push origin HEAD:main || { echo "push rejected: main moved during this run, retrying on top of it"; git pull --rebase -X theirs origin main && git push origin HEAD:main; }
