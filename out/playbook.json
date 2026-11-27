@@ -1,0 +1,517 @@
+{
+ "table": {
+  "GILT5YBEES": {
+   "Expansion": "Neutral",
+   "Tightening": "Avoid",
+   "Squeeze": "Favour",
+   "Easing": "Neutral"
+  },
+  "GOLDBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "SILVERBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "NIFTYBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Favour",
+   "Squeeze": "Avoid",
+   "Easing": "Neutral"
+  },
+  "PSUBNKBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Favour",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "ITBEES": {
+   "Expansion": "Neutral",
+   "Tightening": "Neutral",
+   "Squeeze": "Neutral",
+   "Easing": "Neutral"
+  },
+  "CPSEETF": {
+   "Expansion": "Favour",
+   "Tightening": "Avoid",
+   "Squeeze": "Avoid",
+   "Easing": "Neutral"
+  },
+  "MON100": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Neutral",
+   "Easing": "Avoid"
+  },
+  "BTC": {
+   "Expansion": "Avoid",
+   "Tightening": "Favour",
+   "Squeeze": "Favour",
+   "Easing": "Avoid"
+  },
+  "LIQUIDBEES": {
+   "Expansion": "Avoid",
+   "Tightening": "Neutral",
+   "Squeeze": "Favour",
+   "Easing": "Favour"
+  }
+ },
+ "evidence": {
+  "GILT5YBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 0.53,
+     "asset_avg": 0.75,
+     "days": 1214
+    },
+    "2020-now": {
+     "phase_avg": 0.55,
+     "asset_avg": 0.47,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 0.6,
+     "asset_avg": 0.75,
+     "days": 699
+    },
+    "2020-now": {
+     "phase_avg": -0.04,
+     "asset_avg": 0.47,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 1.06,
+     "asset_avg": 0.75,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 0.73,
+     "asset_avg": 0.47,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 0.98,
+     "asset_avg": 0.75,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": 0.18,
+     "asset_avg": 0.47,
+     "days": 180
+    }
+   }
+  },
+  "GOLDBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.04,
+     "asset_avg": 0.93,
+     "days": 1214
+    },
+    "2020-now": {
+     "phase_avg": 2.45,
+     "asset_avg": 1.46,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.26,
+     "asset_avg": 0.93,
+     "days": 699
+    },
+    "2020-now": {
+     "phase_avg": 0.52,
+     "asset_avg": 1.46,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 0.42,
+     "asset_avg": 0.93,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 1.41,
+     "asset_avg": 1.46,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 0.9,
+     "asset_avg": 0.93,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": -0.38,
+     "asset_avg": 1.46,
+     "days": 180
+    }
+   }
+  },
+  "SILVERBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.54,
+     "asset_avg": 1.0,
+     "days": 1214
+    },
+    "2020-now": {
+     "phase_avg": 4.18,
+     "asset_avg": 1.97,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.59,
+     "asset_avg": 1.0,
+     "days": 699
+    },
+    "2020-now": {
+     "phase_avg": 1.92,
+     "asset_avg": 1.97,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": -0.35,
+     "asset_avg": 1.0,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 0.61,
+     "asset_avg": 1.97,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 0.61,
+     "asset_avg": 1.0,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": -1.68,
+     "asset_avg": 1.97,
+     "days": 180
+    }
+   }
+  },
+  "NIFTYBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.21,
+     "asset_avg": 0.72,
+     "days": 1226
+    },
+    "2020-now": {
+     "phase_avg": 1.35,
+     "asset_avg": 1.07,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.01,
+     "asset_avg": 0.72,
+     "days": 711
+    },
+    "2020-now": {
+     "phase_avg": 1.6,
+     "asset_avg": 1.07,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": -0.01,
+     "asset_avg": 0.72,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 1.02,
+     "asset_avg": 1.07,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 0.95,
+     "asset_avg": 0.72,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": -0.79,
+     "asset_avg": 1.07,
+     "days": 180
+    }
+   }
+  },
+  "PSUBNKBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.34,
+     "asset_avg": 0.8,
+     "days": 1136
+    },
+    "2020-now": {
+     "phase_avg": 2.8,
+     "asset_avg": 2.04,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.41,
+     "asset_avg": 0.8,
+     "days": 628
+    },
+    "2020-now": {
+     "phase_avg": 2.58,
+     "asset_avg": 2.04,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": -0.01,
+     "asset_avg": 0.8,
+     "days": 823
+    },
+    "2020-now": {
+     "phase_avg": 1.47,
+     "asset_avg": 2.04,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": -0.42,
+     "asset_avg": 0.8,
+     "days": 281
+    },
+    "2020-now": {
+     "phase_avg": 0.16,
+     "asset_avg": 2.04,
+     "days": 180
+    }
+   }
+  },
+  "ITBEES": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.12,
+     "asset_avg": 1.15,
+     "days": 1226
+    },
+    "2020-now": {
+     "phase_avg": 1.41,
+     "asset_avg": 1.21,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.13,
+     "asset_avg": 1.15,
+     "days": 711
+    },
+    "2020-now": {
+     "phase_avg": 2.55,
+     "asset_avg": 1.21,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 0.91,
+     "asset_avg": 1.15,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 1.3,
+     "asset_avg": 1.21,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 2.45,
+     "asset_avg": 1.15,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": -2.26,
+     "asset_avg": 1.21,
+     "days": 180
+    }
+   }
+  },
+  "CPSEETF": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.0,
+     "asset_avg": 0.38,
+     "days": 897
+    },
+    "2020-now": {
+     "phase_avg": 3.31,
+     "asset_avg": 1.87,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 0.35,
+     "asset_avg": 0.38,
+     "days": 460
+    },
+    "2020-now": {
+     "phase_avg": 0.8,
+     "asset_avg": 1.87,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 0.06,
+     "asset_avg": 0.38,
+     "days": 696
+    },
+    "2020-now": {
+     "phase_avg": 0.76,
+     "asset_avg": 1.87,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": -0.82,
+     "asset_avg": 0.38,
+     "days": 274
+    },
+    "2020-now": {
+     "phase_avg": 2.11,
+     "asset_avg": 1.87,
+     "days": 180
+    }
+   }
+  },
+  "MON100": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 1.88,
+     "asset_avg": 1.64,
+     "days": 1214
+    },
+    "2020-now": {
+     "phase_avg": 2.5,
+     "asset_avg": 2.07,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 1.15,
+     "asset_avg": 1.64,
+     "days": 699
+    },
+    "2020-now": {
+     "phase_avg": 2.87,
+     "asset_avg": 2.07,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 2.12,
+     "asset_avg": 1.64,
+     "days": 881
+    },
+    "2020-now": {
+     "phase_avg": 1.52,
+     "asset_avg": 2.07,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 0.81,
+     "asset_avg": 1.64,
+     "days": 289
+    },
+    "2020-now": {
+     "phase_avg": 0.89,
+     "asset_avg": 2.07,
+     "days": 180
+    }
+   }
+  },
+  "BTC": {
+   "Expansion": {
+    "2008-2019": {
+     "phase_avg": 6.54,
+     "asset_avg": 7.55,
+     "days": 517
+    },
+    "2020-now": {
+     "phase_avg": 3.57,
+     "asset_avg": 4.17,
+     "days": 673
+    }
+   },
+   "Tightening": {
+    "2008-2019": {
+     "phase_avg": 10.79,
+     "asset_avg": 7.55,
+     "days": 249
+    },
+    "2020-now": {
+     "phase_avg": 6.02,
+     "asset_avg": 4.17,
+     "days": 323
+    }
+   },
+   "Squeeze": {
+    "2008-2019": {
+     "phase_avg": 8.22,
+     "asset_avg": 7.55,
+     "days": 436
+    },
+    "2020-now": {
+     "phase_avg": 5.54,
+     "asset_avg": 4.17,
+     "days": 606
+    }
+   },
+   "Easing": {
+    "2008-2019": {
+     "phase_avg": 4.35,
+     "asset_avg": 7.55,
+     "days": 178
+    },
+    "2020-now": {
+     "phase_avg": -1.52,
+     "asset_avg": 4.17,
+     "days": 180
+    }
+   }
+  }
+ },
+ "method": "Favour if the phase's average forward 1-month return beats the asset's own average in BOTH 2008-2019 and 2020-now (at least 40 days each); Avoid if below in both; otherwise Neutral. Cash: Favour where most risk assets are Avoid, Avoid where most are Favour."
+}

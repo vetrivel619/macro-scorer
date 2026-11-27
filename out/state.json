@@ -1,0 +1,993 @@
+{
+ "product": "Macro Scorer™",
+ "author": "Vetrivj",
+ "version": "2.0",
+ "built": "2026-11-27 16:51 UTC",
+ "asof": "2026-11-27",
+ "coverage": "12/12",
+ "score": {
+  "s": 0.0,
+  "s_auto": 0,
+  "s_core": -1.0,
+  "s5": -1.2,
+  "d20": 0.8,
+  "strength": "mild"
+ },
+ "phase": {
+  "name": "Squeeze",
+  "since": "2026-11-20",
+  "days": 6,
+  "level": "-",
+  "dir": "down",
+  "next": "Easing",
+  "next_needs": {
+   "measure": "4-week change",
+   "verb": "rise to",
+   "target": 2.0,
+   "now": 0.8,
+   "gap": 1.2,
+   "text": "Easing needs the 4-week change to rise to +2 (now +0.8)"
+  },
+  "cadence": "every morning"
+ },
+ "alarms": {
+  "up": {
+   "status": "Off",
+   "legs": [
+    {
+     "id": "us2y",
+     "state": 1,
+     "on": true,
+     "since": "2026-11-20"
+    },
+    {
+     "id": "dxy",
+     "state": -1,
+     "on": false,
+     "since": "2026-09-23"
+    },
+    {
+     "id": "etf",
+     "state": -1,
+     "on": false,
+     "since": "2026-11-24"
+    }
+   ]
+  },
+  "down": {
+   "status": "Watch",
+   "legs": [
+    {
+     "id": "us2y",
+     "state": 1,
+     "on": false,
+     "since": "2026-11-20"
+    },
+    {
+     "id": "dxy",
+     "state": -1,
+     "on": true,
+     "since": "2026-09-23"
+    },
+    {
+     "id": "etf",
+     "state": -1,
+     "on": true,
+     "since": "2026-11-24"
+    }
+   ]
+  }
+ },
+ "india": {
+  "score": 3,
+  "coverage": "4/4"
+ },
+ "confirm_days": 10,
+ "signals": [
+  {
+   "id": "us2y",
+   "group": "Macro",
+   "signal": "US 2-year yield",
+   "state": 1,
+   "value": 4.61,
+   "unit": "%",
+   "as_of": "2026-11-25",
+   "since": "2026-11-20",
+   "days_in_state": 5,
+   "chg_1w": -0.19,
+   "detail": "20-day high 4.88%, low 4.46%, avg 4.67%",
+   "rule_up": "2Y ≤ 20-day high − 0.15 and below its 20-day avg",
+   "rule_down": "2Y ≥ 20-day low + 0.15 and above its 20-day avg",
+   "rule_zero": "Range-bound: the Fed is not being repriced"
+  },
+  {
+   "id": "hike",
+   "group": "Macro",
+   "signal": "Fed path pricing (3M bill − Fed funds)",
+   "state": -1,
+   "value": 46.0,
+   "unit": "bp",
+   "as_of": "2026-11-25",
+   "since": "2026-06-03",
+   "days_in_state": 175,
+   "chg_1w": 0.0,
+   "detail": "3M bill 4.34% vs Fed funds 3.88%",
+   "rule_up": "Gap below -10 bp (a cut is priced)",
+   "rule_down": "Gap above +15 bp (a hike is priced)",
+   "rule_zero": "-10 to +15 bp: the Fed is expected to hold"
+  },
+  {
+   "id": "dxy",
+   "group": "Macro",
+   "signal": "Dollar index (DXY)",
+   "state": -1,
+   "value": 103.69,
+   "unit": "",
+   "as_of": "2026-11-26",
+   "since": "2026-09-23",
+   "days_in_state": 64,
+   "chg_1w": -0.21,
+   "detail": "50-day avg 102.20, 60-day high 104.32, low 98.77",
+   "rule_up": "Below its 50-day avg and ≥ 2% under its 60-day high",
+   "rule_down": "Above its 50-day avg and ≥ 2% over its 60-day low",
+   "rule_zero": "No break either way"
+  },
+  {
+   "id": "real10",
+   "group": "Macro",
+   "signal": "10-year real yield",
+   "state": 1,
+   "value": 2.73,
+   "unit": "%",
+   "as_of": "2026-11-25",
+   "since": "2026-11-25",
+   "days_in_state": 0,
+   "chg_1w": -0.15,
+   "detail": "20-day high 2.92%, low 2.60%, avg 2.75%",
+   "rule_up": "Real 10Y ≤ 20-day high − 0.15 and below its 20-day avg",
+   "rule_down": "Real 10Y ≥ 20-day low + 0.15 and above its 20-day avg",
+   "rule_zero": "Flat real yields"
+  },
+  {
+   "id": "wti",
+   "group": "Macro",
+   "signal": "WTI crude oil",
+   "state": 1,
+   "value": 85.66,
+   "unit": "$",
+   "as_of": "2026-11-26",
+   "since": "2026-11-04",
+   "days_in_state": 22,
+   "chg_1w": 2.45,
+   "detail": "50-day avg $92.55 (-7.4%)",
+   "rule_up": "More than 2% below its 50-day avg",
+   "rule_down": "More than 2% above its 50-day avg",
+   "rule_zero": "Within 2% of its 50-day avg"
+  },
+  {
+   "id": "credit",
+   "group": "Stress",
+   "signal": "Credit stress (HYG ÷ IEF)",
+   "state": -1,
+   "value": 0.8312,
+   "unit": "",
+   "as_of": "2026-11-25",
+   "since": "2026-11-18",
+   "days_in_state": 7,
+   "chg_1w": -0.0142,
+   "detail": "-4.0% vs 60-day high; deepest in 30 days -4.0%",
+   "rule_up": "Fell ≥ 2% off its 60-day high within 30 days and now above its 10-day avg (healing)",
+   "rule_down": "Now ≥ 2% below its 60-day high and below its 10-day avg (stress building)",
+   "rule_zero": "No stress in the last 30 days"
+  },
+  {
+   "id": "vix",
+   "group": "Stress",
+   "signal": "VIX spike and fade",
+   "state": 1,
+   "value": 26.8,
+   "unit": "",
+   "as_of": "2026-11-26",
+   "since": "2026-11-26",
+   "days_in_state": 0,
+   "chg_1w": -1.64,
+   "detail": "30-day peak 35.89",
+   "rule_up": "30-day peak ≥ 25 and VIX ≤ 0.75 × that peak (fade)",
+   "rule_down": "VIX ≥ 25 and above 0.75 × its 30-day peak (spike active)",
+   "rule_zero": "No spike to 25 in the last 30 days"
+  },
+  {
+   "id": "funding",
+   "group": "Crypto",
+   "signal": "BTC funding rate (7-day avg)",
+   "state": 0,
+   "value": 0.0043,
+   "unit": "% / 8h",
+   "as_of": "2026-11-27",
+   "since": "2026-06-20",
+   "days_in_state": 160,
+   "chg_1w": 0.0011,
+   "detail": "latest day 0.0099% per 8h",
+   "rule_up": "7-day avg below 0 (shorts crowded)",
+   "rule_down": "7-day avg above +0.03% per 8h (froth)",
+   "rule_zero": "0 to +0.03%: normal positioning"
+  },
+  {
+   "id": "stable",
+   "group": "Crypto",
+   "signal": "Stablecoin supply",
+   "state": -1,
+   "value": 281.9,
+   "unit": "$bn",
+   "as_of": "2026-11-27",
+   "since": "2026-10-27",
+   "days_in_state": 31,
+   "chg_1w": -1.5,
+   "detail": "30-day change -5.87%",
+   "rule_up": "30-day change above +1%",
+   "rule_down": "30-day change below −1%",
+   "rule_zero": "Between −1% and +1%"
+  },
+  {
+   "id": "btc155",
+   "group": "Crypto",
+   "signal": "BTC vs 155-day average",
+   "state": 0,
+   "value": 61424.0,
+   "unit": "$",
+   "as_of": "2026-11-27",
+   "since": "2026-11-12",
+   "days_in_state": 15,
+   "chg_1w": 2625.0,
+   "detail": "155-day avg $72,491, rising",
+   "rule_up": "Above its 155-day avg and the avg is higher than 20 days ago",
+   "rule_down": "Below its 155-day avg and the avg is lower than 20 days ago",
+   "rule_zero": "Price and slope disagree: trend in transition"
+  },
+  {
+   "id": "cbprem",
+   "group": "Crypto",
+   "signal": "Coinbase premium (7-day avg)",
+   "state": -1,
+   "value": -0.152,
+   "unit": "%",
+   "as_of": "2026-11-27",
+   "since": "2026-09-28",
+   "days_in_state": 60,
+   "chg_1w": -0.037,
+   "detail": "Coinbase $61,424 vs offshore $61,505",
+   "rule_up": "7-day avg premium above +0.02%",
+   "rule_down": "7-day avg premium below −0.02%",
+   "rule_zero": "Within ±0.02%"
+  },
+  {
+   "id": "breadth",
+   "group": "Breadth",
+   "signal": "Equal-weight vs S&P 500 (RSP ÷ SPY)",
+   "state": 1,
+   "value": 0.301,
+   "unit": "",
+   "as_of": "2026-11-25",
+   "since": "2026-11-11",
+   "days_in_state": 14,
+   "chg_1w": 0.006,
+   "detail": "50-day avg 0.2836, rising",
+   "rule_up": "Ratio above its 50-day avg and the avg is higher than 20 days ago",
+   "rule_down": "Ratio below its 50-day avg and the avg is lower than 20 days ago",
+   "rule_zero": "Mixed: participation not clearly widening or narrowing"
+  },
+  {
+   "id": "etf",
+   "group": "Hand check",
+   "signal": "BTC spot ETF flows",
+   "state": -1,
+   "value": -1.0,
+   "unit": "",
+   "as_of": "2026-11-27",
+   "since": "2026-11-24",
+   "days_in_state": 3,
+   "chg_1w": null,
+   "detail": "hand check (tick)",
+   "rule_up": "Last 3 completed US days all net inflow (Farside Total)",
+   "rule_down": "Last 3 completed US days all net outflow",
+   "rule_zero": "Mixed days"
+  },
+  {
+   "id": "usdinr",
+   "group": "India",
+   "signal": "USD / INR",
+   "state": 1,
+   "value": 92.51,
+   "unit": "₹",
+   "as_of": "2026-11-27",
+   "since": "2026-11-02",
+   "days_in_state": 25,
+   "chg_1w": -0.78,
+   "detail": "20-day avg ₹93.72, 50-day avg ₹94.86",
+   "rule_up": "Below its 20-day avg and the 20-day avg is below the 50-day avg",
+   "rule_down": "Above its 20-day avg and the 20-day avg is above the 50-day avg",
+   "rule_zero": "Short and medium trends disagree"
+  },
+  {
+   "id": "indiavix",
+   "group": "India",
+   "signal": "India VIX",
+   "state": 0,
+   "value": 16.25,
+   "unit": "",
+   "as_of": "2026-11-27",
+   "since": "2026-11-12",
+   "days_in_state": 15,
+   "chg_1w": -1.07,
+   "detail": "20-day avg 16.28 (-0%)",
+   "rule_up": "Below 0.95 × its 20-day avg",
+   "rule_down": "Above 1.1 × its 20-day avg",
+   "rule_zero": "Near its normal level"
+  },
+  {
+   "id": "nifty",
+   "group": "India",
+   "signal": "Nifty 50 trend",
+   "state": 1,
+   "value": 25864.0,
+   "unit": "",
+   "as_of": "2026-11-27",
+   "since": "2026-11-20",
+   "days_in_state": 7,
+   "chg_1w": 64.0,
+   "detail": "50-day avg 23,665, rising",
+   "rule_up": "Above its 50-day avg and the avg is higher than 20 days ago",
+   "rule_down": "Below its 50-day avg and the avg is lower than 20 days ago",
+   "rule_zero": "Price and slope disagree"
+  },
+  {
+   "id": "fii",
+   "group": "India",
+   "signal": "FII flows into India",
+   "state": 1,
+   "value": 1.0,
+   "unit": "",
+   "as_of": "2026-11-27",
+   "since": "2026-11-24",
+   "days_in_state": 3,
+   "chg_1w": null,
+   "detail": "hand check (tick)",
+   "rule_up": "Last 3 NSE sessions all FII net buying (cash)",
+   "rule_down": "Last 3 NSE sessions all FII net selling",
+   "rule_zero": "Mixed sessions"
+  }
+ ],
+ "rotation": {
+  "phase": "Squeeze",
+  "confirmed": false,
+  "rows": [
+   {
+    "asset": "LIQUIDBEES",
+    "what": "Cash (overnight money)",
+    "stance": "Favour",
+    "trend": "up",
+    "vs_50d": null,
+    "ret_4w": 0.5,
+    "price": null,
+    "as_of": null,
+    "verdict": "Act / hold",
+    "prepare": "Neutral",
+    "confirmed": false,
+    "rank": 7
+   },
+   {
+    "asset": "GILT5YBEES",
+    "what": "Indian govt bonds, 5Y",
+    "stance": "Favour",
+    "trend": "up",
+    "vs_50d": 0.63,
+    "ret_4w": 1.19,
+    "price": 66.13,
+    "as_of": "2026-11-27",
+    "verdict": "Act / hold",
+    "prepare": "Avoid",
+    "confirmed": false,
+    "rank": 6
+   },
+   {
+    "asset": "GOLDBEES",
+    "what": "Gold",
+    "stance": "Avoid",
+    "trend": "down",
+    "vs_50d": -12.82,
+    "ret_4w": -11.2,
+    "price": 102.32,
+    "as_of": "2026-11-27",
+    "verdict": "Stay out",
+    "prepare": "Neutral",
+    "confirmed": false,
+    "rank": 8
+   },
+   {
+    "asset": "SILVERBEES",
+    "what": "Silver",
+    "stance": "Avoid",
+    "trend": "down",
+    "vs_50d": -24.02,
+    "ret_4w": -16.49,
+    "price": 144.75,
+    "as_of": "2026-11-27",
+    "verdict": "Stay out",
+    "prepare": "Neutral",
+    "confirmed": false,
+    "rank": 9
+   },
+   {
+    "asset": "NIFTYBEES",
+    "what": "Nifty 50",
+    "stance": "Avoid",
+    "trend": "up",
+    "vs_50d": 9.51,
+    "ret_4w": 12.17,
+    "price": 294.89,
+    "as_of": "2026-11-27",
+    "verdict": "Trim on strength",
+    "prepare": "Favour",
+    "confirmed": false,
+    "rank": 2
+   },
+   {
+    "asset": "PSUBNKBEES",
+    "what": "PSU banks",
+    "stance": "Avoid",
+    "trend": "up",
+    "vs_50d": 12.6,
+    "ret_4w": 16.41,
+    "price": 106.68,
+    "as_of": "2026-11-27",
+    "verdict": "Trim on strength",
+    "prepare": "Favour",
+    "confirmed": false,
+    "rank": 1
+   },
+   {
+    "asset": "ITBEES",
+    "what": "Indian IT",
+    "stance": "Neutral",
+    "trend": "up",
+    "vs_50d": 8.31,
+    "ret_4w": 1.32,
+    "price": 36.71,
+    "as_of": "2026-11-27",
+    "verdict": "Hold size",
+    "prepare": "Neutral",
+    "confirmed": false,
+    "rank": 5
+   },
+   {
+    "asset": "CPSEETF",
+    "what": "Energy and PSU stocks",
+    "stance": "Avoid",
+    "trend": "up",
+    "vs_50d": 1.56,
+    "ret_4w": 3.96,
+    "price": 91.56,
+    "as_of": "2026-11-27",
+    "verdict": "Trim on strength",
+    "prepare": "Avoid",
+    "confirmed": false,
+    "rank": 4
+   },
+   {
+    "asset": "MON100",
+    "what": "US Nasdaq-100",
+    "stance": "Neutral",
+    "trend": "down",
+    "vs_50d": -2.19,
+    "ret_4w": 6.43,
+    "price": 303.27,
+    "as_of": "2026-11-27",
+    "verdict": "Hold size",
+    "prepare": "Neutral",
+    "confirmed": false,
+    "rank": 3
+   },
+   {
+    "asset": "BTC",
+    "what": "Bitcoin",
+    "stance": "Favour",
+    "trend": "down",
+    "vs_50d": -19.64,
+    "ret_4w": -22.64,
+    "price": 5682335.46,
+    "as_of": "2026-11-27",
+    "verdict": "Wait for trend",
+    "prepare": "Favour",
+    "confirmed": false,
+    "rank": 10
+   }
+  ],
+  "money_in": [
+   "PSUBNKBEES",
+   "NIFTYBEES",
+   "MON100"
+  ],
+  "money_out": [
+   "GOLDBEES",
+   "SILVERBEES",
+   "BTC"
+  ],
+  "easing_order": [
+   {
+    "asset": "GILT5YBEES",
+    "trend_up": true
+   },
+   {
+    "asset": "GOLDBEES",
+    "trend_up": false
+   },
+   {
+    "asset": "SILVERBEES",
+    "trend_up": false
+   },
+   {
+    "asset": "BTC",
+    "trend_up": false
+   },
+   {
+    "asset": "NIFTYBEES",
+    "trend_up": true
+   },
+   {
+    "asset": "ITBEES",
+    "trend_up": true
+   }
+  ],
+  "cash_note": "Cash shown at about 0.5% per 4 weeks (overnight rate)."
+ },
+ "playbook": {
+  "GILT5YBEES": {
+   "Expansion": "Neutral",
+   "Tightening": "Avoid",
+   "Squeeze": "Favour",
+   "Easing": "Neutral"
+  },
+  "GOLDBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "SILVERBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "NIFTYBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Favour",
+   "Squeeze": "Avoid",
+   "Easing": "Neutral"
+  },
+  "PSUBNKBEES": {
+   "Expansion": "Favour",
+   "Tightening": "Favour",
+   "Squeeze": "Avoid",
+   "Easing": "Avoid"
+  },
+  "ITBEES": {
+   "Expansion": "Neutral",
+   "Tightening": "Neutral",
+   "Squeeze": "Neutral",
+   "Easing": "Neutral"
+  },
+  "CPSEETF": {
+   "Expansion": "Favour",
+   "Tightening": "Avoid",
+   "Squeeze": "Avoid",
+   "Easing": "Neutral"
+  },
+  "MON100": {
+   "Expansion": "Favour",
+   "Tightening": "Neutral",
+   "Squeeze": "Neutral",
+   "Easing": "Avoid"
+  },
+  "BTC": {
+   "Expansion": "Avoid",
+   "Tightening": "Favour",
+   "Squeeze": "Favour",
+   "Easing": "Avoid"
+  },
+  "LIQUIDBEES": {
+   "Expansion": "Avoid",
+   "Tightening": "Neutral",
+   "Squeeze": "Favour",
+   "Easing": "Favour"
+  }
+ },
+ "phases": [
+  "Expansion",
+  "Tightening",
+  "Squeeze",
+  "Easing"
+ ],
+ "checks": [],
+ "changes": [
+  {
+   "date": "2026-11-21",
+   "gate": "Gate 1",
+   "rule": "scoring and phase rules",
+   "old": "spec",
+   "new": "spec (unchanged)",
+   "reason": "No candidate fix (A-E) beat the spec rules on the design years (2008-2019); see out/backtest.json. V chose Option 1: keep the scoring, change its use.",
+   "evidence": "Spec rules: T5 passed in every period; T1 4/7, T3 15.2 changes/yr, T4 57%, T6 14/23 failed. 4-week direction carries no return information; confirmed Easing is followed by negative returns."
+  },
+  {
+   "date": "2026-11-21",
+   "gate": "Gate 1",
+   "rule": "presentation",
+   "old": "phase-first",
+   "new": "score-first",
+   "reason": "Score level is the evidenced part; phases under 10 trading days are labelled 'unconfirmed'; India score shown as the warning for India-led falls (T1 misses: Nifty 2010, 2024-25, 2026).",
+   "evidence": "Short phase runs = 38% of runs but 9% of days."
+  },
+  {
+   "date": "2026-11-21",
+   "gate": "Gate 1",
+   "rule": "playbook",
+   "old": "spec chapter 8 hypothesis",
+   "new": "measured (M5)",
+   "reason": "Spec chapter 8: cells the data contradicts are changed before go-live. T6 was 14/23.",
+   "evidence": "See out/playbook.json."
+  }
+ ],
+ "parked": "Option 3 (phase redesign) parked by V; to be tested later on live data the engine has not seen.",
+ "backtest": {
+  "built": "2026-11-21 18:28 UTC",
+  "episodes": [
+   {
+    "start": "2007-10-09",
+    "lows": [
+     "2009-03-09",
+     "2008-10-27"
+    ],
+    "who": [
+     "S&P 500 -57%",
+     "Nifty -60%"
+    ]
+   },
+   {
+    "start": "2010-11-09",
+    "lows": [
+     "2011-12-20"
+    ],
+    "who": [
+     "Nifty -28%"
+    ]
+   },
+   {
+    "start": "2015-03-03",
+    "lows": [
+     "2016-02-25"
+    ],
+    "who": [
+     "Nifty -23%"
+    ]
+   },
+   {
+    "start": "2018-09-20",
+    "lows": [
+     "2018-12-24"
+    ],
+    "who": [
+     "S&P 500 -20%"
+    ]
+   },
+   {
+    "start": "2020-01-14",
+    "lows": [
+     "2020-03-23",
+     "2020-03-23"
+    ],
+    "who": [
+     "Nifty -38%",
+     "S&P 500 -34%"
+    ]
+   },
+   {
+    "start": "2021-10-18",
+    "lows": [
+     "2022-06-17",
+     "2022-10-12"
+    ],
+    "who": [
+     "Nifty -17%",
+     "S&P 500 -25%"
+    ]
+   },
+   {
+    "start": "2024-09-26",
+    "lows": [
+     "2025-03-04",
+     "2025-04-08"
+    ],
+    "who": [
+     "Nifty -16%",
+     "S&P 500 -19%"
+    ]
+   },
+   {
+    "start": "2026-01-02",
+    "lows": [
+     "2026-10-08"
+    ],
+    "who": [
+     "Nifty -16%"
+    ]
+   }
+  ],
+  "spec": {
+   "all": {
+    "T1": {
+     "name": "Warning before falls",
+     "result": "4/7",
+     "pass_": false,
+     "luck": 0.8372569089048106
+    },
+    "T2": {
+     "name": "Easing near lows",
+     "result": "8/8",
+     "pass_": true,
+     "luck": 0.9928205128205129
+    },
+    "T3": {
+     "name": "Phase changes per year",
+     "result": 15.2,
+     "pass_": false
+    },
+    "T4": {
+     "name": "Changes in loop order",
+     "result": "57%",
+     "pass_": false
+    },
+    "T5": {
+     "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+     "result": "4/4",
+     "pass_": true
+    },
+    "T6": {
+     "name": "Playbook cells agree with returns",
+     "result": "14/23",
+     "pass_": false
+    },
+    "T7": {
+     "name": "Turn-up alarm within 40 days of the low",
+     "result": "4/8",
+     "pass_": null,
+     "fires_per_year": 2.8
+    }
+   },
+   "design": {
+    "T1": {
+     "name": "Warning before falls",
+     "result": "2/3",
+     "pass_": false,
+     "luck": 0.8576051779935275
+    },
+    "T2": {
+     "name": "Easing near lows",
+     "result": "3/3",
+     "pass_": true,
+     "luck": 0.9967532467532467
+    },
+    "T3": {
+     "name": "Phase changes per year",
+     "result": 16.8,
+     "pass_": false
+    },
+    "T4": {
+     "name": "Changes in loop order",
+     "result": "55%",
+     "pass_": false
+    },
+    "T5": {
+     "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+     "result": "4/4",
+     "pass_": true
+    },
+    "T6": {
+     "name": "Playbook cells agree with returns",
+     "result": "14/23",
+     "pass_": false
+    },
+    "T7": {
+     "name": "Turn-up alarm within 40 days of the low",
+     "result": "1/3",
+     "pass_": null,
+     "fires_per_year": 2.2
+    }
+   },
+   "test": {
+    "T1": {
+     "name": "Warning before falls",
+     "result": "2/4",
+     "pass_": false,
+     "luck": 0.7949438202247191
+    },
+    "T2": {
+     "name": "Easing near lows",
+     "result": "4/4",
+     "pass_": true,
+     "luck": 0.9887005649717514
+    },
+    "T3": {
+     "name": "Phase changes per year",
+     "result": 12.5,
+     "pass_": false
+    },
+    "T4": {
+     "name": "Changes in loop order",
+     "result": "60%",
+     "pass_": false
+    },
+    "T5": {
+     "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+     "result": "4/4",
+     "pass_": true
+    },
+    "T6": {
+     "name": "Playbook cells agree with returns",
+     "result": "12/23",
+     "pass_": false
+    },
+    "T7": {
+     "name": "Turn-up alarm within 40 days of the low",
+     "result": "3/4",
+     "pass_": null,
+     "fires_per_year": 3.8
+    }
+   }
+  },
+  "matrix": {
+   "GILT5YBEES": {
+    "Expansion": 0.54,
+    "Tightening": 0.39,
+    "Squeeze": 0.93,
+    "Easing": 0.66,
+    "all": 0.64
+   },
+   "GOLDBEES": {
+    "Expansion": 1.54,
+    "Tightening": 1.03,
+    "Squeeze": 0.82,
+    "Easing": 0.55,
+    "all": 1.12
+   },
+   "SILVERBEES": {
+    "Expansion": 2.48,
+    "Tightening": 1.69,
+    "Squeeze": 0.04,
+    "Easing": -0.04,
+    "all": 1.33
+   },
+   "NIFTYBEES": {
+    "Expansion": 1.26,
+    "Tightening": 1.2,
+    "Squeeze": 0.41,
+    "Easing": 0.15,
+    "all": 0.88
+   },
+   "PSUBNKBEES": {
+    "Expansion": 1.88,
+    "Tightening": 1.81,
+    "Squeeze": 0.62,
+    "Easing": -0.39,
+    "all": 1.26
+   },
+   "ITBEES": {
+    "Expansion": 1.22,
+    "Tightening": 1.58,
+    "Squeeze": 1.07,
+    "Easing": 0.64,
+    "all": 1.2
+   },
+   "CPSEETF": {
+    "Expansion": 1.99,
+    "Tightening": 0.54,
+    "Squeeze": 0.39,
+    "Easing": 0.29,
+    "all": 1.02
+   },
+   "MON100": {
+    "Expansion": 2.1,
+    "Tightening": 1.7,
+    "Squeeze": 1.88,
+    "Easing": 0.82,
+    "all": 1.83
+   },
+   "BTC": {
+    "Expansion": 4.86,
+    "Tightening": 8.1,
+    "Squeeze": 6.66,
+    "Easing": 1.76,
+    "all": 5.69
+   }
+  },
+  "candidates": [
+   {
+    "id": "spec",
+    "label": "Spec rules (as approved)",
+    "design": {
+     "T1": "2/3",
+     "T3": 16.8,
+     "T4": "55%",
+     "T5": "4/4",
+     "T6": "14/23"
+    }
+   },
+   {
+    "id": "A",
+    "label": "A · direction band ±2 → ±3",
+    "design": {
+     "T1": "2/3",
+     "T3": 13.2,
+     "T4": "48%",
+     "T5": "3/4",
+     "T6": "12/23"
+    }
+   },
+   {
+    "id": "B",
+    "label": "B · direction band ±3 + level band ±1 → ±2",
+    "design": {
+     "T1": "2/3",
+     "T3": 10.7,
+     "T4": "63%",
+     "T5": "2/4",
+     "T6": "14/23"
+    }
+   },
+   {
+    "id": "C",
+    "label": "C · stress override (VIX and credit both −1: panic 'easers' count 0)",
+    "design": {
+     "T1": "2/3",
+     "T3": 19.2,
+     "T4": "53%",
+     "T5": "2/4",
+     "T6": "13/23"
+    }
+   },
+   {
+    "id": "A+C",
+    "label": "A + C",
+    "design": {
+     "T1": "2/3",
+     "T3": 16.0,
+     "T4": "46%",
+     "T5": "2/4",
+     "T6": "14/23"
+    }
+   },
+   {
+    "id": "D",
+    "label": "D · direction over 60 days (20-day avg score vs 60 days ago), band ±2",
+    "design": {
+     "T1": "0/3",
+     "T3": 7.0,
+     "T4": "43%",
+     "T5": "2/4",
+     "T6": "11/23"
+    }
+   },
+   {
+    "id": "E",
+    "label": "E · direction over 60 days, band ±2, level band ±2",
+    "design": {
+     "T1": "0/3",
+     "T3": 5.9,
+     "T4": "59%",
+     "T5": "2/4",
+     "T6": "7/23"
+    }
+   }
+  ]
+ }
+}

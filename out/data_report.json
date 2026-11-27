@@ -1,0 +1,635 @@
+{
+ "built": "2026-11-27 03:53 UTC",
+ "series": [
+  {
+   "name": "ust_2y",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal us2y",
+   "kind": "b",
+   "expected_start": "1990",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4874,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 4,
+    "ending": "2007-09-04"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "ust_3m",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal hike",
+   "kind": "b",
+   "expected_start": "1990",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4871,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 4,
+    "ending": "2007-09-04"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "effr",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal hike",
+   "kind": "b",
+   "expected_start": "2000",
+   "first": "2007-06-01",
+   "last": "2026-11-24",
+   "rows": 4894,
+   "days_old": 3,
+   "largest_gap": {
+    "days": 4,
+    "ending": "2007-09-04"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "dxy",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal dxy",
+   "kind": "b",
+   "expected_start": "1985",
+   "first": "2007-06-01",
+   "last": "2026-11-26",
+   "rows": 4906,
+   "days_old": 1,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "real_10y",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal real10",
+   "kind": "b",
+   "expected_start": "2003",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4874,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 4,
+    "ending": "2007-09-04"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "wti",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal wti",
+   "kind": "b",
+   "expected_start": "2000",
+   "first": "2007-06-01",
+   "last": "2026-11-26",
+   "rows": 4905,
+   "days_old": 1,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "hyg",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal credit",
+   "kind": "b",
+   "expected_start": "2007-04",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "ief",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal credit / bond proxy",
+   "kind": "b",
+   "expected_start": "2002",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "vix",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal vix",
+   "kind": "b",
+   "expected_start": "1990",
+   "first": "2007-06-01",
+   "last": "2026-11-26",
+   "rows": 4907,
+   "days_old": 1,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "funding",
+   "source": "Binance",
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal funding",
+   "kind": "c",
+   "expected_start": "2019-09",
+   "first": "2019-09-10",
+   "last": "2026-11-27",
+   "rows": 2636,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 1,
+    "ending": "2019-09-11"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "stable",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal stable",
+   "kind": "c",
+   "expected_start": "2017",
+   "first": "2020-01-01",
+   "last": "2026-11-27",
+   "rows": 2523,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 1,
+    "ending": "2020-01-02"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "btc",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal btc155 / asset BTC",
+   "kind": "c",
+   "expected_start": "2014-09",
+   "first": "2014-09-17",
+   "last": "2026-11-27",
+   "rows": 4454,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 2,
+    "ending": "2026-11-27"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "btc_cb",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal cbprem",
+   "kind": "c",
+   "expected_start": "2015-07",
+   "first": "2015-07-20",
+   "last": "2026-11-27",
+   "rows": 4149,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 1,
+    "ending": "2015-07-21"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "btc_off",
+   "source": "Binance",
+   "error": null,
+   "new_rows": 1,
+   "used_for": "signal cbprem",
+   "kind": "c",
+   "expected_start": "2017-08",
+   "first": "2017-08-17",
+   "last": "2026-11-27",
+   "rows": 3390,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 1,
+    "ending": "2017-08-18"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "rsp",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal breadth",
+   "kind": "b",
+   "expected_start": "2003",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "spy",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "signal breadth",
+   "kind": "b",
+   "expected_start": "1993",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "usdinr",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "signal usdinr / INR conversion",
+   "kind": "b",
+   "expected_start": "2003",
+   "first": "2007-06-01",
+   "last": "2026-11-27",
+   "rows": 5052,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 26,
+    "ending": "2008-08-26"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "indiavix",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "signal indiavix",
+   "kind": "b",
+   "expected_start": "2008-03",
+   "first": "2008-03-03",
+   "last": "2026-11-27",
+   "rows": 4590,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "nifty",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "signal nifty / proxy NIFTYBEES",
+   "kind": "b",
+   "expected_start": "2007-09",
+   "first": "2007-09-17",
+   "last": "2026-11-27",
+   "rows": 4709,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "spx",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "backtest episodes",
+   "kind": "b",
+   "expected_start": "1985",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "gold",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "proxy GOLDBEES / overlay",
+   "kind": "b",
+   "expected_start": "2000",
+   "first": "2007-06-01",
+   "last": "2026-11-26",
+   "rows": 4905,
+   "days_old": 1,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "silver",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "proxy SILVERBEES",
+   "kind": "b",
+   "expected_start": "2000",
+   "first": "2007-06-01",
+   "last": "2026-11-26",
+   "rows": 4904,
+   "days_old": 1,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "ndx",
+   "source": null,
+   "error": null,
+   "new_rows": 0,
+   "used_for": "proxy MON100",
+   "kind": "b",
+   "expected_start": "1985",
+   "first": "2007-06-01",
+   "last": "2026-11-25",
+   "rows": 4904,
+   "days_old": 2,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2012-10-31"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "cnx_psubank",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "proxy PSUBNKBEES",
+   "kind": "b",
+   "expected_start": "2011",
+   "first": "2011-01-31",
+   "last": "2026-11-27",
+   "rows": 3882,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "cnx_it",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "proxy ITBEES",
+   "kind": "b",
+   "expected_start": "2007-09",
+   "first": "2007-09-17",
+   "last": "2026-11-27",
+   "rows": 4724,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "cnx_energy",
+   "source": null,
+   "error": null,
+   "new_rows": 2,
+   "used_for": "proxy CPSEETF",
+   "kind": "b",
+   "expected_start": "2011",
+   "first": "2011-01-31",
+   "last": "2026-11-27",
+   "rows": 3882,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "LIQUIDBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2008",
+   "first": "2009-01-02",
+   "last": "2026-11-27",
+   "rows": 4411,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "GILT5YBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2021",
+   "first": "2021-04-07",
+   "last": "2026-11-27",
+   "rows": 1386,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2021-11-08"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "GOLDBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2008",
+   "first": "2009-01-02",
+   "last": "2026-11-27",
+   "rows": 4408,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "SILVERBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2022",
+   "first": "2022-02-04",
+   "last": "2026-11-27",
+   "rows": 1186,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2022-04-18"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "NIFTYBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2008",
+   "first": "2009-01-02",
+   "last": "2026-11-27",
+   "rows": 4409,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "PSUBNKBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2008",
+   "first": "2009-01-02",
+   "last": "2026-11-27",
+   "rows": 4409,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  },
+  {
+   "name": "ITBEES",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2020",
+   "first": "2020-06-30",
+   "last": "2026-11-27",
+   "rows": 1587,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 5,
+    "ending": "2022-04-18"
+   },
+   "unusual_gaps": 0
+  },
+  {
+   "name": "CPSEETF",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2014",
+   "first": "2014-03-28",
+   "last": "2026-11-27",
+   "rows": 3117,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-04-03"
+   },
+   "unusual_gaps": 2
+  },
+  {
+   "name": "MON100",
+   "source": null,
+   "error": null,
+   "new_rows": 1,
+   "used_for": "asset",
+   "kind": "b",
+   "expected_start": "2011",
+   "first": "2011-03-29",
+   "last": "2026-11-27",
+   "rows": 3858,
+   "days_old": 0,
+   "largest_gap": {
+    "days": 6,
+    "ending": "2014-10-07"
+   },
+   "unusual_gaps": 1
+  }
+ ]
+}

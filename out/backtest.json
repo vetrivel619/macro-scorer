@@ -1,0 +1,6697 @@
+{
+ "built": "2026-11-21 18:28 UTC",
+ "episodes": [
+  {
+   "start": "2007-10-09",
+   "lows": [
+    "2009-03-09",
+    "2008-10-27"
+   ],
+   "who": [
+    "S&P 500 -57%",
+    "Nifty -60%"
+   ]
+  },
+  {
+   "start": "2010-11-09",
+   "lows": [
+    "2011-12-20"
+   ],
+   "who": [
+    "Nifty -28%"
+   ]
+  },
+  {
+   "start": "2015-03-03",
+   "lows": [
+    "2016-02-25"
+   ],
+   "who": [
+    "Nifty -23%"
+   ]
+  },
+  {
+   "start": "2018-09-20",
+   "lows": [
+    "2018-12-24"
+   ],
+   "who": [
+    "S&P 500 -20%"
+   ]
+  },
+  {
+   "start": "2020-01-14",
+   "lows": [
+    "2020-03-23",
+    "2020-03-23"
+   ],
+   "who": [
+    "Nifty -38%",
+    "S&P 500 -34%"
+   ]
+  },
+  {
+   "start": "2021-10-18",
+   "lows": [
+    "2022-06-17",
+    "2022-10-12"
+   ],
+   "who": [
+    "Nifty -17%",
+    "S&P 500 -25%"
+   ]
+  },
+  {
+   "start": "2024-09-26",
+   "lows": [
+    "2025-03-04",
+    "2025-04-08"
+   ],
+   "who": [
+    "Nifty -16%",
+    "S&P 500 -19%"
+   ]
+  },
+  {
+   "start": "2026-01-02",
+   "lows": [
+    "2026-10-08"
+   ],
+   "who": [
+    "Nifty -16%"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "spec",
+   "label": "Spec rules (as approved)",
+   "kw": {},
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "4/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.8372569089048106
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9928205128205129
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 15.2,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "57%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 3.2,
+        "squeeze": 1.6,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 3.2,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 26.9,
+        "squeeze": 12.8,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.6,
+        "squeeze": 2.3,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "14/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.8
+     },
+     "share": {
+      "Expansion": "39%",
+      "Tightening": "21%",
+      "Squeeze": "30%",
+      "Easing": "10%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8576051779935275
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9967532467532467
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 16.8,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "55%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 2.0,
+        "squeeze": 1.6,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.6,
+        "squeeze": 2.1,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 30.5,
+        "squeeze": 19.0,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 1.4,
+        "squeeze": 1.1,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "14/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.2
+     },
+     "share": {
+      "Expansion": "39%",
+      "Tightening": "23%",
+      "Squeeze": "28%",
+      "Easing": "9%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/4",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.7949438202247191
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9887005649717514
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 12.5,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "60%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 5.3,
+        "squeeze": 1.6,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 4.3,
+        "squeeze": 1.5,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 24.1,
+        "squeeze": 8.1,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 4.6,
+        "squeeze": 4.1,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "12/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "37%",
+      "Tightening": "18%",
+      "Squeeze": "34%",
+      "Easing": "11%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.54,
+     "Tightening": 0.39,
+     "Squeeze": 0.93,
+     "Easing": 0.66,
+     "all": 0.64
+    },
+    "GOLDBEES": {
+     "Expansion": 1.54,
+     "Tightening": 1.03,
+     "Squeeze": 0.82,
+     "Easing": 0.55,
+     "all": 1.12
+    },
+    "SILVERBEES": {
+     "Expansion": 2.48,
+     "Tightening": 1.69,
+     "Squeeze": 0.04,
+     "Easing": -0.04,
+     "all": 1.33
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.26,
+     "Tightening": 1.2,
+     "Squeeze": 0.41,
+     "Easing": 0.15,
+     "all": 0.88
+    },
+    "PSUBNKBEES": {
+     "Expansion": 1.88,
+     "Tightening": 1.81,
+     "Squeeze": 0.62,
+     "Easing": -0.39,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.22,
+     "Tightening": 1.58,
+     "Squeeze": 1.07,
+     "Easing": 0.64,
+     "all": 1.2
+    },
+    "CPSEETF": {
+     "Expansion": 1.99,
+     "Tightening": 0.54,
+     "Squeeze": 0.39,
+     "Easing": 0.29,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 2.1,
+     "Tightening": 1.7,
+     "Squeeze": 1.88,
+     "Easing": 0.82,
+     "all": 1.83
+    },
+    "BTC": {
+     "Expansion": 4.86,
+     "Tightening": 8.1,
+     "Squeeze": 6.66,
+     "Easing": 1.76,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "A",
+   "label": "A \u00b7 direction band \u00b12 \u2192 \u00b13",
+   "kw": {
+    "dir_band": 3.0
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "5/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7625383828045036
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8892307692307693
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 11.8,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "48%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 3.0,
+        "squeeze": 1.4,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 3.1,
+        "squeeze": 1.6,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 31.3,
+        "squeeze": 11.8,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.4,
+        "squeeze": 2.3,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "16/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.8
+     },
+     "share": {
+      "Expansion": "36%",
+      "Tightening": "23%",
+      "Squeeze": "31%",
+      "Easing": "10%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7330097087378641
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9383116883116883
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 13.2,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "48%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 1.7,
+        "squeeze": 1.7,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.5,
+        "squeeze": 2.4,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 32.8,
+        "squeeze": 20.6,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 1.2,
+        "squeeze": 1.9,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "12/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.2
+     },
+     "share": {
+      "Expansion": "39%",
+      "Tightening": "23%",
+      "Squeeze": "27%",
+      "Easing": "11%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/4",
+      "pass_": true,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8033707865168539
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8050847457627118
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 9.3,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "50%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 5.7,
+        "squeeze": 0.9,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 4.5,
+        "squeeze": 0.6,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 30.0,
+        "squeeze": 6.2,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 5.0,
+        "squeeze": 3.0,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "15/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "31%",
+      "Tightening": "24%",
+      "Squeeze": "37%",
+      "Easing": "8%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.63,
+     "Tightening": 0.28,
+     "Squeeze": 0.82,
+     "Easing": 1.01,
+     "all": 0.64
+    },
+    "GOLDBEES": {
+     "Expansion": 1.7,
+     "Tightening": 0.84,
+     "Squeeze": 0.68,
+     "Easing": 1.01,
+     "all": 1.12
+    },
+    "SILVERBEES": {
+     "Expansion": 2.58,
+     "Tightening": 1.63,
+     "Squeeze": -0.31,
+     "Easing": 1.11,
+     "all": 1.33
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.16,
+     "Tightening": 1.35,
+     "Squeeze": 0.24,
+     "Easing": 0.71,
+     "all": 0.88
+    },
+    "PSUBNKBEES": {
+     "Expansion": 1.65,
+     "Tightening": 2.19,
+     "Squeeze": 0.21,
+     "Easing": 0.89,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.03,
+     "Tightening": 1.84,
+     "Squeeze": 0.7,
+     "Easing": 1.84,
+     "all": 1.2
+    },
+    "CPSEETF": {
+     "Expansion": 1.69,
+     "Tightening": 1.23,
+     "Squeeze": 0.48,
+     "Easing": 0.02,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 1.86,
+     "Tightening": 2.11,
+     "Squeeze": 1.72,
+     "Easing": 1.32,
+     "all": 1.83
+    },
+    "BTC": {
+     "Expansion": 6.48,
+     "Tightening": 5.11,
+     "Squeeze": 7.12,
+     "Easing": -0.07,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "B",
+   "label": "B \u00b7 direction band \u00b13 + level band \u00b11 \u2192 \u00b12",
+   "kw": {
+    "dir_band": 3.0,
+    "level_band": 2.0
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "5/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7625383828045036
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8892307692307693
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 9.9,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "67%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 3.3,
+        "squeeze": 1.3,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 3.3,
+        "squeeze": 1.5,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 34.3,
+        "squeeze": 8.7,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.2,
+        "squeeze": 2.8,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "17/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.8
+     },
+     "share": {
+      "Expansion": "34%",
+      "Tightening": "27%",
+      "Squeeze": "27%",
+      "Easing": "12%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7330097087378641
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9383116883116883
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 10.7,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "63%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "2/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 1.9,
+        "squeeze": 1.8,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.3,
+        "squeeze": 3.1,
+        "pass_": false
+       },
+       "BTC": {
+        "expansion": 37.1,
+        "squeeze": 17.2,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 0.9,
+        "squeeze": 2.8,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "14/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.2
+     },
+     "share": {
+      "Expansion": "37%",
+      "Tightening": "26%",
+      "Squeeze": "24%",
+      "Easing": "13%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/4",
+      "pass_": true,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8033707865168539
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8050847457627118
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 8.6,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "76%",
+      "pass_": true
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 6.4,
+        "squeeze": 0.5,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 5.4,
+        "squeeze": -0.6,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 32.1,
+        "squeeze": 2.6,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 5.2,
+        "squeeze": 2.7,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "18/23",
+      "pass_": true,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "29%",
+      "Tightening": "29%",
+      "Squeeze": "32%",
+      "Easing": "10%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.62,
+     "Tightening": 0.51,
+     "Squeeze": 0.67,
+     "Easing": 0.93,
+     "all": 0.64
+    },
+    "GOLDBEES": {
+     "Expansion": 1.81,
+     "Tightening": 0.64,
+     "Squeeze": 0.86,
+     "Easing": 0.84,
+     "all": 1.12
+    },
+    "SILVERBEES": {
+     "Expansion": 2.71,
+     "Tightening": 0.81,
+     "Squeeze": 0.24,
+     "Easing": 1.06,
+     "all": 1.33
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.24,
+     "Tightening": 1.03,
+     "Squeeze": 0.4,
+     "Easing": 0.58,
+     "all": 0.88
+    },
+    "PSUBNKBEES": {
+     "Expansion": 1.89,
+     "Tightening": 1.65,
+     "Squeeze": 0.47,
+     "Easing": 0.35,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.51,
+     "Tightening": 1.46,
+     "Squeeze": 0.93,
+     "Easing": 0.27,
+     "all": 1.2
+    },
+    "CPSEETF": {
+     "Expansion": 1.9,
+     "Tightening": 1.21,
+     "Squeeze": 0.38,
+     "Easing": -0.17,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 2.2,
+     "Tightening": 1.8,
+     "Squeeze": 1.98,
+     "Easing": 0.47,
+     "all": 1.83
+    },
+    "BTC": {
+     "Expansion": 7.12,
+     "Tightening": 6.57,
+     "Squeeze": 6.06,
+     "Easing": -0.45,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "C",
+   "label": "C \u00b7 stress override (VIX and credit both \u22121: panic 'easers' count 0)",
+   "kw": {
+    "stress_override": true
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "4/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.8526100307062436
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9928205128205129
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 17.5,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "55%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 2.7,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.9,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 27.7,
+        "squeeze": 13.7,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.3,
+        "squeeze": 2.7,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "15/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.8
+     },
+     "share": {
+      "Expansion": "38%",
+      "Tightening": "18%",
+      "Squeeze": "33%",
+      "Easing": "11%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8559870550161812
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9967532467532467
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 19.2,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "53%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "2/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 1.7,
+        "squeeze": 1.7,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.2,
+        "squeeze": 2.2,
+        "pass_": false
+       },
+       "BTC": {
+        "expansion": 31.5,
+        "squeeze": 18.6,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 1.4,
+        "squeeze": 1.4,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "13/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.2
+     },
+     "share": {
+      "Expansion": "40%",
+      "Tightening": "18%",
+      "Squeeze": "31%",
+      "Easing": "10%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/4",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.8314606741573034
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9887005649717514
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 14.5,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "61%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 4.7,
+        "squeeze": 2.2,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 4.4,
+        "squeeze": 1.5,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 24.6,
+        "squeeze": 10.1,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 4.2,
+        "squeeze": 4.7,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "13/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "35%",
+      "Tightening": "18%",
+      "Squeeze": "35%",
+      "Easing": "13%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.45,
+     "Tightening": 0.35,
+     "Squeeze": 0.96,
+     "Easing": 0.81,
+     "all": 0.64
+    },
+    "GOLDBEES": {
+     "Expansion": 1.39,
+     "Tightening": 0.85,
+     "Squeeze": 1.09,
+     "Easing": 0.73,
+     "all": 1.12
+    },
+    "SILVERBEES": {
+     "Expansion": 2.49,
+     "Tightening": 1.12,
+     "Squeeze": 0.57,
+     "Easing": -0.07,
+     "all": 1.33
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.37,
+     "Tightening": 1.07,
+     "Squeeze": 0.41,
+     "Easing": 0.27,
+     "all": 0.88
+    },
+    "PSUBNKBEES": {
+     "Expansion": 2.41,
+     "Tightening": 1.39,
+     "Squeeze": 0.31,
+     "Easing": -0.17,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.32,
+     "Tightening": 1.19,
+     "Squeeze": 1.37,
+     "Easing": 0.25,
+     "all": 1.2
+    },
+    "CPSEETF": {
+     "Expansion": 2.11,
+     "Tightening": 0.58,
+     "Squeeze": 0.4,
+     "Easing": 0.05,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 2.05,
+     "Tightening": 1.64,
+     "Squeeze": 2.1,
+     "Easing": 0.49,
+     "all": 1.83
+    },
+    "BTC": {
+     "Expansion": 4.94,
+     "Tightening": 8.48,
+     "Squeeze": 6.8,
+     "Easing": 0.74,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "A+C",
+   "label": "A + C",
+   "kw": {
+    "dir_band": 3.0,
+    "stress_override": true
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "5/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7911975435005117
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9241025641025641
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 14.5,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "47%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 2.8,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.9,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 31.3,
+        "squeeze": 14.0,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.1,
+        "squeeze": 2.8,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "15/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.8
+     },
+     "share": {
+      "Expansion": "35%",
+      "Tightening": "21%",
+      "Squeeze": "33%",
+      "Easing": "11%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "2/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7637540453074434
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.9464285714285714
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 16.0,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "46%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "2/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 1.9,
+        "squeeze": 1.7,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.2,
+        "squeeze": 2.4,
+        "pass_": false
+       },
+       "BTC": {
+        "expansion": 33.5,
+        "squeeze": 20.5,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 0.9,
+        "squeeze": 2.1,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "14/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.2
+     },
+     "share": {
+      "Expansion": "38%",
+      "Tightening": "21%",
+      "Squeeze": "30%",
+      "Easing": "12%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/4",
+      "pass_": true,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8314606741573034
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.884180790960452
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 11.8,
+      "pass_": false
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "52%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 4.7,
+        "squeeze": 2.2,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 4.5,
+        "squeeze": 1.3,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 29.5,
+        "squeeze": 9.9,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 4.8,
+        "squeeze": 3.8,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "15/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "30%",
+      "Tightening": "22%",
+      "Squeeze": "38%",
+      "Easing": "10%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.5,
+     "Tightening": 0.27,
+     "Squeeze": 0.88,
+     "Easing": 1.05,
+     "all": 0.64
+    },
+    "GOLDBEES": {
+     "Expansion": 1.45,
+     "Tightening": 0.81,
+     "Squeeze": 0.99,
+     "Easing": 1.04,
+     "all": 1.12
+    },
+    "SILVERBEES": {
+     "Expansion": 2.56,
+     "Tightening": 1.21,
+     "Squeeze": 0.29,
+     "Easing": 0.81,
+     "all": 1.33
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.16,
+     "Tightening": 1.47,
+     "Squeeze": 0.35,
+     "Easing": 0.45,
+     "all": 0.88
+    },
+    "PSUBNKBEES": {
+     "Expansion": 2.1,
+     "Tightening": 2.02,
+     "Squeeze": 0.16,
+     "Easing": 0.3,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.05,
+     "Tightening": 1.66,
+     "Squeeze": 1.17,
+     "Easing": 0.86,
+     "all": 1.2
+    },
+    "CPSEETF": {
+     "Expansion": 1.89,
+     "Tightening": 1.14,
+     "Squeeze": 0.48,
+     "Easing": -0.17,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 1.81,
+     "Tightening": 2.09,
+     "Squeeze": 2.0,
+     "Easing": 0.83,
+     "all": 1.83
+    },
+    "BTC": {
+     "Expansion": 6.5,
+     "Tightening": 5.53,
+     "Squeeze": 7.71,
+     "Easing": -1.89,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "D",
+   "label": "D \u00b7 direction over 60 days (20-day avg score vs 60 days ago), band \u00b12",
+   "kw": {
+    "smooth": 20,
+    "lookback": 60,
+    "dir_band": 2.0
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": false
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": false
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.65527950310559
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.828838174273859
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 6.6,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "52%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 3.9,
+        "squeeze": 1.1,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 3.7,
+        "squeeze": 1.9,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 43.6,
+        "squeeze": 4.7,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.6,
+        "squeeze": 2.8,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "17/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.7
+     },
+     "share": {
+      "Expansion": "40%",
+      "Tightening": "21%",
+      "Squeeze": "31%",
+      "Easing": "8%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "0/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": false
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.636963696369637
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8725165562913907
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 7.0,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "43%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "2/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 2.2,
+        "squeeze": 1.7,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.3,
+        "squeeze": 3.4,
+        "pass_": false
+       },
+       "BTC": {
+        "expansion": 49.5,
+        "squeeze": 9.4,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 1.5,
+        "squeeze": 3.1,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "11/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.1
+     },
+     "share": {
+      "Expansion": "42%",
+      "Tightening": "20%",
+      "Squeeze": "30%",
+      "Easing": "8%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/4",
+      "pass_": true,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.6825842696629213
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7627118644067796
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 5.8,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "72%",
+      "pass_": true
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 7.4,
+        "squeeze": 0.1,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 6.4,
+        "squeeze": -0.4,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 38.3,
+        "squeeze": 1.3,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 4.6,
+        "squeeze": 2.4,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "16/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "36%",
+      "Tightening": "23%",
+      "Squeeze": "33%",
+      "Easing": "9%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.43,
+     "Tightening": 0.44,
+     "Squeeze": 0.96,
+     "Easing": 0.81,
+     "all": 0.63
+    },
+    "GOLDBEES": {
+     "Expansion": 0.99,
+     "Tightening": 1.58,
+     "Squeeze": 1.36,
+     "Easing": -0.19,
+     "all": 1.13
+    },
+    "SILVERBEES": {
+     "Expansion": 1.5,
+     "Tightening": 1.99,
+     "Squeeze": 1.1,
+     "Easing": -0.18,
+     "all": 1.34
+    },
+    "NIFTYBEES": {
+     "Expansion": 1.09,
+     "Tightening": 1.01,
+     "Squeeze": 0.62,
+     "Easing": 0.68,
+     "all": 0.89
+    },
+    "PSUBNKBEES": {
+     "Expansion": 1.34,
+     "Tightening": 2.94,
+     "Squeeze": 0.3,
+     "Easing": 0.24,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.37,
+     "Tightening": 1.05,
+     "Squeeze": 0.72,
+     "Easing": 2.16,
+     "all": 1.16
+    },
+    "CPSEETF": {
+     "Expansion": 1.74,
+     "Tightening": 1.18,
+     "Squeeze": 0.39,
+     "Easing": -0.24,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 1.88,
+     "Tightening": 1.85,
+     "Squeeze": 1.81,
+     "Easing": 0.99,
+     "all": 1.78
+    },
+    "BTC": {
+     "Expansion": 11.03,
+     "Tightening": 0.76,
+     "Squeeze": 4.94,
+     "Easing": -2.95,
+     "all": 5.69
+    }
+   }
+  },
+  {
+   "id": "E",
+   "label": "E \u00b7 direction over 60 days, band \u00b12, level band \u00b12",
+   "kw": {
+    "smooth": 20,
+    "lookback": 60,
+    "dir_band": 2.0,
+    "level_band": 2.0
+   },
+   "results": {
+    "all": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/7",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2007-10-09",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": null
+       },
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": false
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": false
+       },
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.65527950310559
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "8/8",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "who": "S&P 500 -57%, Nifty -60%",
+        "pass_": true
+       },
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       },
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.828838174273859
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 5.8,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "66%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "3/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 3.8,
+        "squeeze": 0.8,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 3.4,
+        "squeeze": 2.0,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 44.5,
+        "squeeze": 3.4,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 2.4,
+        "squeeze": 2.7,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "13/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "4/8",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2008-10-27",
+        "fired": false
+       },
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       },
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.7
+     },
+     "share": {
+      "Expansion": "38%",
+      "Tightening": "22%",
+      "Squeeze": "30%",
+      "Easing": "10%"
+     }
+    },
+    "design": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "0/3",
+      "pass_": false,
+      "rows": [
+       {
+        "start": "2010-11-09",
+        "who": "Nifty -28%",
+        "pass_": false
+       },
+       {
+        "start": "2015-03-03",
+        "who": "Nifty -23%",
+        "pass_": false
+       },
+       {
+        "start": "2018-09-20",
+        "who": "S&P 500 -20%",
+        "pass_": false
+       }
+      ],
+      "luck": 0.636963696369637
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "3/3",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "who": "Nifty -28%",
+        "pass_": true
+       },
+       {
+        "low": "2016-02-25",
+        "who": "Nifty -23%",
+        "pass_": true
+       },
+       {
+        "low": "2018-12-24",
+        "who": "S&P 500 -20%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.8725165562913907
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 5.9,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "59%",
+      "pass_": false
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "2/4",
+      "pass_": false,
+      "rows": {
+       "SPX": {
+        "expansion": 2.2,
+        "squeeze": 1.2,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 2.0,
+        "squeeze": 3.3,
+        "pass_": false
+       },
+       "BTC": {
+        "expansion": 50.7,
+        "squeeze": 8.1,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 1.4,
+        "squeeze": 3.4,
+        "pass_": false
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "7/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "1/3",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2011-12-20",
+        "fired": false
+       },
+       {
+        "low": "2016-02-25",
+        "fired": false
+       },
+       {
+        "low": "2018-12-24",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 2.1
+     },
+     "share": {
+      "Expansion": "40%",
+      "Tightening": "19%",
+      "Squeeze": "31%",
+      "Easing": "10%"
+     }
+    },
+    "test": {
+     "T1": {
+      "name": "Warning before falls",
+      "result": "3/4",
+      "pass_": true,
+      "rows": [
+       {
+        "start": "2020-01-14",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "start": "2021-10-18",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "start": "2024-09-26",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": false
+       },
+       {
+        "start": "2026-01-02",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.6825842696629213
+     },
+     "T2": {
+      "name": "Easing near lows",
+      "result": "4/4",
+      "pass_": true,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "who": "Nifty -38%, S&P 500 -34%",
+        "pass_": true
+       },
+       {
+        "low": "2022-06-17",
+        "who": "Nifty -17%, S&P 500 -25%",
+        "pass_": true
+       },
+       {
+        "low": "2025-03-04",
+        "who": "Nifty -16%, S&P 500 -19%",
+        "pass_": true
+       },
+       {
+        "low": "2026-10-08",
+        "who": "Nifty -16%",
+        "pass_": true
+       }
+      ],
+      "luck": 0.7627118644067796
+     },
+     "T3": {
+      "name": "Phase changes per year",
+      "result": 5.5,
+      "pass_": true
+     },
+     "T4": {
+      "name": "Changes in loop order",
+      "result": "79%",
+      "pass_": true
+     },
+     "T5": {
+      "name": "Risk assets earn more in Expansion than Squeeze (3-month fwd)",
+      "result": "4/4",
+      "pass_": true,
+      "rows": {
+       "SPX": {
+        "expansion": 7.1,
+        "squeeze": 0.2,
+        "pass_": true
+       },
+       "NIFTY": {
+        "expansion": 6.3,
+        "squeeze": -0.3,
+        "pass_": true
+       },
+       "BTC": {
+        "expansion": 38.5,
+        "squeeze": -0.3,
+        "pass_": true
+       },
+       "GOLD": {
+        "expansion": 4.4,
+        "squeeze": 1.6,
+        "pass_": true
+       }
+      }
+     },
+     "T6": {
+      "name": "Playbook cells agree with returns",
+      "result": "14/23",
+      "pass_": false,
+      "cells": [
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "GILT5YBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "GOLDBEES",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "SILVERBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "NIFTYBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "PSUBNKBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "ITBEES",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Tightening",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "CPSEETF",
+        "phase": "Easing",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "MON100",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "MON100",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Expansion",
+        "stance": "Favour",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Tightening",
+        "stance": "Avoid",
+        "ok": false
+       },
+       {
+        "asset": "BTC",
+        "phase": "Squeeze",
+        "stance": "Avoid",
+        "ok": true
+       },
+       {
+        "asset": "BTC",
+        "phase": "Easing",
+        "stance": "Favour",
+        "ok": false
+       }
+      ]
+     },
+     "T7": {
+      "name": "Turn-up alarm within 40 days of the low",
+      "result": "3/4",
+      "pass_": null,
+      "rows": [
+       {
+        "low": "2020-03-23",
+        "fired": true
+       },
+       {
+        "low": "2022-06-17",
+        "fired": false
+       },
+       {
+        "low": "2025-03-04",
+        "fired": true
+       },
+       {
+        "low": "2026-10-08",
+        "fired": true
+       }
+      ],
+      "fires_per_year": 3.8
+     },
+     "share": {
+      "Expansion": "34%",
+      "Tightening": "26%",
+      "Squeeze": "30%",
+      "Easing": "11%"
+     }
+    }
+   },
+   "matrix": {
+    "GILT5YBEES": {
+     "Expansion": 0.54,
+     "Tightening": 0.57,
+     "Squeeze": 0.88,
+     "Easing": 0.32,
+     "all": 0.63
+    },
+    "GOLDBEES": {
+     "Expansion": 0.96,
+     "Tightening": 1.48,
+     "Squeeze": 1.42,
+     "Easing": 0.17,
+     "all": 1.13
+    },
+    "SILVERBEES": {
+     "Expansion": 1.39,
+     "Tightening": 1.67,
+     "Squeeze": 1.3,
+     "Easing": 0.57,
+     "all": 1.34
+    },
+    "NIFTYBEES": {
+     "Expansion": 0.96,
+     "Tightening": 0.82,
+     "Squeeze": 0.75,
+     "Easing": 1.24,
+     "all": 0.89
+    },
+    "PSUBNKBEES": {
+     "Expansion": 0.9,
+     "Tightening": 2.11,
+     "Squeeze": 0.81,
+     "Easing": 2.12,
+     "all": 1.26
+    },
+    "ITBEES": {
+     "Expansion": 1.56,
+     "Tightening": 1.56,
+     "Squeeze": 0.35,
+     "Easing": 1.26,
+     "all": 1.16
+    },
+    "CPSEETF": {
+     "Expansion": 0.93,
+     "Tightening": 1.19,
+     "Squeeze": 0.32,
+     "Easing": 2.8,
+     "all": 1.02
+    },
+    "MON100": {
+     "Expansion": 1.75,
+     "Tightening": 2.45,
+     "Squeeze": 1.37,
+     "Easing": 1.7,
+     "all": 1.78
+    },
+    "BTC": {
+     "Expansion": 10.72,
+     "Tightening": 4.41,
+     "Squeeze": 2.62,
+     "Easing": -0.49,
+     "all": 5.69
+    }
+   }
+  }
+ ],
+ "evidence": {
+  "buckets": {
+   "2008-2019": {
+    "\u2264 \u22124": {
+     "days": 141,
+     "SPX": 2.7,
+     "NIFTY": 7.7,
+     "BTC": -24.6
+    },
+    "\u22124 to \u22121": {
+     "days": 712,
+     "SPX": 1.5,
+     "NIFTY": 0.8,
+     "BTC": 22.8
+    },
+    "\u22121 to +1": {
+     "days": 838,
+     "SPX": 2.3,
+     "NIFTY": 2.5,
+     "BTC": 19.8
+    },
+    "+1 to +4": {
+     "days": 1055,
+     "SPX": 1.8,
+     "NIFTY": 2.3,
+     "BTC": 36.1
+    },
+    "\u2265 +4": {
+     "days": 381,
+     "SPX": 2.6,
+     "NIFTY": 1.5,
+     "BTC": 46.4
+    }
+   },
+   "2020-now": {
+    "\u2264 \u22124": {
+     "days": 209,
+     "SPX": 3.3,
+     "NIFTY": 3.8,
+     "BTC": 11.2
+    },
+    "\u22124 to \u22121": {
+     "days": 431,
+     "SPX": -0.3,
+     "NIFTY": -0.7,
+     "BTC": 0.4
+    },
+    "\u22121 to +1": {
+     "days": 351,
+     "SPX": 2.1,
+     "NIFTY": 1.9,
+     "BTC": 4.9
+    },
+    "+1 to +4": {
+     "days": 531,
+     "SPX": 5.8,
+     "NIFTY": 5.6,
+     "BTC": 20.4
+    },
+    "\u2265 +4": {
+     "days": 276,
+     "SPX": 7.2,
+     "NIFTY": 5.0,
+     "BTC": 42.2
+    }
+   }
+  },
+  "confirmed": {
+   "Expansion": {
+    "days": 1174,
+    "SPX": 1.35,
+    "NIFTY": 1.5,
+    "GOLD": 1.12,
+    "BTC": 6.17
+   },
+   "Tightening": {
+    "days": 514,
+    "SPX": 1.76,
+    "NIFTY": 1.89,
+    "GOLD": 0.38,
+    "BTC": 6.38
+   },
+   "Squeeze": {
+    "days": 952,
+    "SPX": 0.91,
+    "NIFTY": 0.94,
+    "GOLD": 0.62,
+    "BTC": 7.19
+   },
+   "Easing": {
+    "days": 211,
+    "SPX": -0.6,
+    "NIFTY": -0.61,
+    "GOLD": -0.62,
+    "BTC": 0.82
+   }
+  },
+  "direction": {
+   "rising": {
+    "days": 1254,
+    "SPX": 2.7,
+    "NIFTY": 3.1,
+    "BTC": 21.3
+   },
+   "flat": {
+    "days": 2363,
+    "SPX": 2.5,
+    "NIFTY": 2.1,
+    "BTC": 18.7
+   },
+   "falling": {
+    "days": 1288,
+    "SPX": 2.7,
+    "NIFTY": 2.9,
+    "BTC": 21.8
+   }
+  },
+  "short_runs": {
+   "runs": 287,
+   "under_10": 110,
+   "share_days": 0.094
+  }
+ }
+}
