@@ -1,0 +1,381 @@
+<title>Macro Scorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="author" content="Vetrivj">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>
+/* Layout: score-first. A navy/gold masthead, then the score and the cycle compass side by side,
+   then alarms, rotation, signals, India, history and the backtest proof, in reading order. */
+:root{
+  --bg:#f4f6f9; --panel:#ffffff; --ink:#16213a; --muted:#5b667c; --line:#d9dfe8; --soft:#eef1f6;
+  --navy:#14213d; --gold:#b9842a;
+  --exp:#1e7a4c; --tig:#b8730e; --sqz:#b3261e; --eas:#1f5f8b;
+  --up:#1e7a4c; --dn:#b3261e; --neu:#6b7487;
+  --f-display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-data:"IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1424; --panel:#151d31; --ink:#e6eaf3; --muted:#9aa5bb; --line:#26304a; --soft:#1b2440;
+  --navy:#0a1020; --gold:#d6a24a;
+  --exp:#3fb27a; --tig:#e0a03c; --sqz:#ef6b5f; --eas:#5aa6dc;
+  --up:#3fb27a; --dn:#ef6b5f; --neu:#8d97ad; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1424; --panel:#151d31; --ink:#e6eaf3; --muted:#9aa5bb; --line:#26304a; --soft:#1b2440;
+  --navy:#0a1020; --gold:#d6a24a;
+  --exp:#3fb27a; --tig:#e0a03c; --sqz:#ef6b5f; --eas:#5aa6dc;
+  --up:#3fb27a; --dn:#ef6b5f; --neu:#8d97ad; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body);margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+h2{font-size:1.35rem;color:var(--ink)}
+.eyebrow{font:600 .72rem/1 var(--f-body);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.mono,.num{font-family:var(--f-data);font-variant-numeric:tabular-nums}
+a{color:var(--eas)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* masthead */
+.mast{background:var(--navy);color:#fff;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.mast .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:14px}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand h1{font-size:1.45rem;color:#fff}
+.brand .by{color:var(--gold);font-weight:600;font-size:.9rem}
+.meta{font:.8rem var(--f-data);color:#c9d2e3;display:flex;gap:4px 14px;flex-wrap:wrap;min-width:0}
+.banner{display:none;background:var(--sqz);color:#fff;font-weight:600}
+.banner.on{display:block}
+.banner .wrap{padding-block:8px}
+
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding-block:22px 10px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sec-head p{margin:0;color:var(--muted);font-size:.85rem}
+.grid2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px}
+.grid2b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media (max-width:860px){.grid2,.grid2b{grid-template-columns:minmax(0,1fr)}}
+
+/* hero */
+.headline{font-family:var(--f-display);font-size:1.6rem;line-height:1.25;margin:4px 0 14px}
+.phase-chip{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;color:#fff;font:600 .85rem var(--f-body)}
+.unconf{display:inline-block;margin-left:8px;padding:2px 8px;border:1px dashed var(--muted);border-radius:999px;font-size:.75rem;color:var(--muted);vertical-align:middle}
+.score-row{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.big{font:500 3.4rem/1 var(--f-data);font-variant-numeric:tabular-nums}
+.kv{display:grid;gap:2px}
+.kv b{font:500 1.05rem var(--f-data)}
+.kv span{font-size:.75rem;color:var(--muted)}
+.kv .big,.big{font:500 3.4rem/1 var(--f-data);font-variant-numeric:tabular-nums}
+.next{margin-top:10px;padding:10px 12px;background:var(--soft);border-radius:8px;font-size:.9rem}
+svg text{font-family:var(--f-data)}
+
+/* alarms */
+.alarms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:560px){.alarms{grid-template-columns:minmax(0,1fr)}}
+.alarm{border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.alarm h3{font-size:1.05rem;display:flex;justify-content:space-between;gap:8px}
+.status{font:600 .75rem var(--f-body);padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.status.Watch{background:var(--tig);color:#fff;border-color:transparent}
+.status.Fired{background:var(--sqz);color:#fff;border-color:transparent}
+.legs{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font-size:.88rem}
+.legs li{display:flex;justify-content:space-between;gap:4px 8px;flex-wrap:wrap}
+
+/* pills */
+.pill{display:inline-block;min-width:2.3em;text-align:center;padding:1px 7px;border-radius:999px;font:600 .78rem var(--f-data);color:#fff}
+.p1{background:var(--up)} .p0{background:var(--neu)} .pm{background:var(--dn)} .pn{background:transparent;color:var(--muted);border:1px dashed var(--line)}
+.st{font:600 .8rem var(--f-body)}
+.st.Favour{color:var(--up)} .st.Avoid{color:var(--dn)} .st.Neutral{color:var(--neu)}
+
+/* tables */
+.tscroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th{font:600 .72rem var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.r,th.r{text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;font-size:.85rem;align-items:center}
+.chip{padding:2px 10px;border-radius:999px;background:var(--soft);font-weight:500}
+.order{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.82rem;margin-top:10px}
+.order span{padding:2px 9px;border-radius:6px;border:1px solid var(--line)}
+.order span.on{background:var(--eas);color:#fff;border-color:transparent}
+
+/* signals */
+.group-title{font:600 .78rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+.sig{display:grid;grid-template-columns:2.6em minmax(0,1.6fr) minmax(0,1fr) 128px;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.sig .nm{font-weight:600}
+.sig .dt{font-size:.8rem;color:var(--muted)}
+.sig .val{font:500 .9rem var(--f-data);text-align:right}
+.sig .val small{display:block;color:var(--muted);font-size:.75rem}
+.strip{display:flex;gap:1px;height:16px}
+.strip i{flex:1;border-radius:1px}
+.strip i.a{background:var(--up)} .strip i.b{background:var(--neu);opacity:.45} .strip i.c{background:var(--dn)} .strip i.d{background:var(--line)}
+details.rules{grid-column:2 / -1;font-size:.82rem;color:var(--muted)}
+details.rules summary{cursor:pointer;width:max-content}
+@media (max-width:640px){.sig{grid-template-columns:2.6em minmax(0,1fr) auto}.sig .strip{grid-column:2 / -1}}
+
+/* history */
+.controls{display:flex;gap:6px;flex-wrap:wrap}
+.controls button,.controls select{font:500 .8rem var(--f-body);padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.controls button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+
+/* proof */
+.heat td.c{text-align:center;font-family:var(--f-data)}
+.ok{color:var(--up);font-weight:600} .bad{color:var(--dn);font-weight:600}
+.note{font-size:.85rem;color:var(--muted)}
+.copy{font:500 .78rem var(--f-body);padding:3px 9px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);cursor:pointer}
+code{font-family:var(--f-data);font-size:.85em;background:var(--soft);padding:1px 5px;border-radius:4px}
+footer{border-top:1px solid var(--line);margin-top:20px}
+footer .wrap{padding-block:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="brand"><h1>Macro Scorer™</h1><span class="by">by Vetrivj™</span></div>
+    <div class="meta"><span id="m-asof">Data —</span><span id="m-built">Built —</span><span id="m-cov">Coverage —</span></div>
+  </div>
+</header>
+<div class="banner" id="stale"><div class="wrap" id="stale-text"></div></div>
+
+<div class="wrap"><main id="app"><div class="panel empty" id="loading">Loading data… If this stays, run <code>python build.py</code> in the macro-scorer folder.</div></main></div>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Vetrivj™ · Idea and concept belong to Vetrivj · All rights reserved</span><span>A framework for study and reference, not financial advice.</span></div></footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+const PH = ["Expansion","Tightening","Squeeze","Easing"];
+const PHV = {Expansion:"--exp",Tightening:"--tig",Squeeze:"--sqz",Easing:"--eas"};
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sgn = (v,d=1) => v==null||isNaN(v) ? "—" : (v>0?"+":v<0?"−":"") + Math.abs(v).toFixed(d);
+const pill = s => s==null ? '<span class="pill pn">·</span>' : `<span class="pill ${s>0?"p1":s<0?"pm":"p0"}">${s>0?"+1":s<0?"−1":"0"}</span>`;
+const fmtVal = (v,u) => { if(v==null) return "—"; const a=Math.abs(v); const n = a>=1000? v.toLocaleString("en-IN",{maximumFractionDigits:0}) : a<1? v.toFixed(4).replace(/0+$/,"").replace(/\.$/,"") : v.toFixed(2);
+  return ({"$":"$"+n,"₹":"₹"+n,"%":n+"%","bp":n+" bp","$bn":"$"+n+"bn","% / 8h":n+"% / 8h"})[u] ?? n; };
+const fmtDate = d => d ? new Date(d+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}) : "—";
+
+async function getData(){
+  if (window.MS_STATE && window.MS_HISTORY) return [window.MS_STATE, window.MS_HISTORY];
+  const [s,h] = await Promise.all([fetch("state.json").then(r=>r.json()), fetch("history.json").then(r=>r.json())]);
+  return [s,h];
+}
+
+getData().then(([S,H]) => render(S,H)).catch(() => {
+  document.getElementById("loading").innerHTML = "No data file found. Run <code>python build.py</code> in the macro-scorer folder, then reload this page.";
+});
+
+function busDaysBetween(a,b){ let n=0; const d=new Date(a+"T00:00:00"); const e=new Date(b); while(d<e){ d.setDate(d.getDate()+1); const w=d.getDay(); if(w&&w<6&&d<=e) n++; } return n; }
+
+function render(S,H){
+  const rows = H.rows, sigIds = H.signals;
+  document.getElementById("yr").textContent = (S.built||"").slice(0,4) || "2026";
+  document.getElementById("m-asof").textContent = "Data " + fmtDate(S.asof);
+  document.getElementById("m-built").textContent = "Built " + S.built;
+  document.getElementById("m-cov").textContent = "Coverage " + S.coverage;
+  const lag = busDaysBetween(S.asof, new Date());
+  if (lag > 2){ document.getElementById("stale").classList.add("on");
+    document.getElementById("stale-text").textContent = `Data is ${lag} business days old (last close ${fmtDate(S.asof)}). The daily refresh may have failed: run python build.py, or check logs\\.`; }
+
+  const p = S.phase, sc = S.score, conf = p.days >= S.confirm_days;
+  const phc = css(PHV[p.name]) || "#666";
+  const app = document.getElementById("app");
+  app.innerHTML = `
+  <section class="grid2">
+    <div class="panel">
+      <div class="eyebrow">Today's reading · ${fmtDate(S.asof)} close</div>
+      <p class="headline">Money is <b>${p.name==="Expansion"?"loose and loosening":p.name==="Tightening"?"loose but tightening":p.name==="Squeeze"?"tight and tightening":"tight but healing"}</b>.
+        <span class="phase-chip" style="background:${phc}">${esc(p.name)}</span>${conf?"":`<span class="unconf" title="A phase younger than ${S.confirm_days} trading days often reverses">unconfirmed · day ${p.days}</span>`}</p>
+      <div class="score-row">
+        <div class="kv"><span>Core score (−13 to +13)</span><span class="big" style="color:${sc.s<0?css("--dn"):sc.s>0?css("--up"):css("--neu")}">${sgn(sc.s,0)}</span></div>
+        <div class="kv"><span>5-day average</span><b>${sgn(sc.s5,2)}</b></div>
+        <div class="kv"><span>4-week change</span><b>${sgn(sc.d20,2)}</b></div>
+        <div class="kv"><span>Strength</span><b>${esc(sc.strength)}</b></div>
+        <div class="kv"><span>Phase age</span><b>${p.days} d</b></div>
+      </div>
+      <div id="gauge"></div>
+      <div class="next">${p.next_needs?esc(p.next_needs.text)+". ":""}Check <b>${esc(p.cadence)}</b>.
+        ${S.score.s_core!==S.score.s?` Score with your ETF tick: <b>${sgn(S.score.s_core,0)}</b>.`:""}</div>
+    </div>
+    <div class="panel">
+      <div class="sec-head"><div><div class="eyebrow">Cycle compass</div><h2>Where the cycle is</h2></div><p>Dot = today · trail = last 60 trading days</p></div>
+      <div id="compass"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="sec-head"><div><div class="eyebrow">Alarms</div><h2>Turn up and turn down</h2></div>
+      <p>Fired = all 3 legs on, started within 14 days · Watch = 2 of 3</p></div>
+    <div class="alarms">${["up","down"].map(k=>{const a=S.alarms[k]; const names={us2y:"2-year yield",dxy:"Dollar (DXY)",etf:"ETF flows (tick)"};
+      return `<div class="alarm"><h3>${k==="up"?"Turn-up · squeeze ending":"Turn-down · good times ending"}<span class="status ${a.status}">${a.status}</span></h3>
+      <ul class="legs">${a.legs.map(l=>`<li><span>${names[l.id]} ${pill(l.state)}</span><span class="mono" style="color:var(--muted)">${l.on?"on since "+fmtDate(l.since):l.state==null?"no tick":"off"}</span></li>`).join("")}</ul></div>`;}).join("")}</div>
+  </section>
+
+  <section class="panel">
+    <div class="sec-head"><div><div class="eyebrow">Rotation</div><h2>Where money should sit in ${esc(p.name)}</h2></div>
+      <p>${conf?"":"Phase unconfirmed: treat stances as provisional. "}${esc(S.rotation.cash_note)}</p></div>
+    <div class="tscroll"><table>
+      <thead><tr><th>Asset</th><th>Stance</th><th>Trend</th><th class="r">vs 50-day</th><th class="r">4 weeks</th><th class="r">Rank</th><th>Verdict</th>${S.rotation.rows.some(r=>r.prepare)?"<th>Prepare</th>":""}</tr></thead>
+      <tbody>${S.rotation.rows.map(r=>`<tr><td><b>${esc(r.asset)}</b><br><span class="note">${esc(r.what)}</span></td>
+        <td><span class="st ${r.stance}">${r.stance}</span></td><td>${r.trend==="up"?"▲ up":"▼ down"}</td>
+        <td class="r num">${r.vs_50d==null?"—":sgn(r.vs_50d,1)+"%"}</td><td class="r num">${r.ret_4w==null?"—":sgn(r.ret_4w,1)+"%"}</td>
+        <td class="r num">${r.rank??"—"}</td><td><b>${esc(r.verdict)}</b></td>${S.rotation.rows.some(x=>x.prepare)?`<td><span class="st ${r.prepare||""}">${r.prepare||""}</span></td>`:""}</tr>`).join("")}</tbody></table></div>
+    <div class="chips"><span class="eyebrow">Money flowing in</span>${S.rotation.money_in.map(a=>`<span class="chip">${a}</span>`).join("")}
+      <span class="eyebrow" style="margin-left:10px">Flowing out</span>${S.rotation.money_out.map(a=>`<span class="chip">${a}</span>`).join("")}</div>
+    <div class="order"><span class="eyebrow" style="border:0;padding:0">Easing order</span>${S.rotation.easing_order.map(e=>`<span class="${e.trend_up?"on":""}">${e.asset}</span>`).join("→")}</div>
+    <p class="note">Stances come from measured returns: Favour only where the phase beat the asset's average in both 2008–2019 and 2020–now. Bitcoin's stances are noisy because a few huge rallies dominate its average; follow its trend column.</p>
+  </section>
+
+  <section class="panel">
+    <div class="sec-head"><div><div class="eyebrow">Signals</div><h2>The 13 core and 4 India signals</h2></div><p>Strip = last 60 trading days (green +1, grey 0, red −1)</p></div>
+    <div id="sigs"></div>
+  </section>
+
+  <section class="grid2b">
+    <div class="panel" id="india"></div>
+    <div class="panel">
+      <div class="eyebrow">Hand checks</div><h2>Your two ticks</h2>
+      <p class="note">These two cannot be read automatically. Check the source, then record your tick on the PC. A tick counts for 7 days.</p>
+      ${[["etf","BTC spot ETF flows","farside.co.uk/btc · column “Total”, last 3 completed US days","https://farside.co.uk/btc/"],["fii","FII flows into India","NSE FII/DII report · cash market, last 3 sessions","https://www.nseindia.com/reports/fii-dii"]].map(([id,nm,src,url])=>{
+        const r=S.signals.find(x=>x.id===id); return `<div style="border-top:1px solid var(--line);padding:10px 0;display:grid;gap:6px">
+        <div style="display:flex;justify-content:space-between;gap:8px"><b>${nm}</b>${pill(r&&r.state)}</div>
+        <span class="note">${src} · <a href="${url}" target="_blank" rel="noopener">open</a></span>
+        <span><code id="cmd-${id}">python tick.py ${id} +1</code> <button class="copy" data-copy="cmd-${id}">Copy</button>
+        <span class="note">(use −1 / 0 / +1)</span></span></div>`;}).join("")}
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="sec-head"><div><div class="eyebrow">History</div><h2>The score since 2008</h2></div>
+      <div class="controls" role="group" aria-label="Range">
+        ${["6M","1Y","5Y","All"].map(r=>`<button type="button" data-range="${r}" aria-pressed="${r==="1Y"}">${r}</button>`).join("")}
+        <select id="overlay" aria-label="Overlay a price"><option value="">No overlay</option><option value="spx">S&amp;P 500</option><option value="nifty">Nifty 50</option><option value="gold">Gold</option><option value="btc">Bitcoin</option></select>
+      </div></div>
+    <div id="hist"></div>
+    <div class="legend">${PH.map(x=>`<span><i style="background:var(${PHV[x]});opacity:.35"></i>${x}</span>`).join("")}<span><i style="background:var(--ink)"></i>5-day score</span></div>
+  </section>
+
+  <section class="panel" id="proof"></section>`;
+
+  drawGauge(sc);
+  drawCompass(rows);
+  drawSignals(S, rows, sigIds);
+  drawIndia(S);
+  setupHistory(rows);
+  drawProof(S);
+  document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",()=>{const el=document.getElementById(b.dataset.copy);
+    const t=el.textContent; const done=()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1500)};
+    if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);});}));
+}
+
+function drawGauge(sc){
+  const W=640,H=64,x0=14,w=W-28, X=v=>x0+(v+13)/26*w;
+  const zones=[[-13,-8,"--sqz",.95],[-8,-4,"--sqz",.6],[-4,-1,"--sqz",.28],[-1,1,"--neu",.25],[1,4,"--exp",.28],[4,8,"--exp",.6],[8,13,"--exp",.95]];
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Score gauge">`;
+  zones.forEach(([a,b,c,o])=>s+=`<rect x="${X(a)}" y="18" width="${X(b)-X(a)-1}" height="14" fill="var(${c})" opacity="${o}"/>`);
+  [-13,-8,-4,0,4,8,13].forEach(v=>s+=`<text x="${X(v)}" y="50" font-size="11" text-anchor="middle" fill="var(--muted)">${v>0?"+"+v:v}</text>`);
+  const m=X(Math.max(-13,Math.min(13,sc.s5)));
+  s+=`<line x1="${m}" x2="${m}" y1="10" y2="40" stroke="var(--ink)" stroke-width="2.5"/><text x="${m}" y="8" font-size="10.5" text-anchor="middle" fill="var(--ink)">5-day ${sgn(sc.s5,1)}</text>`;
+  s+=`<text x="${x0}" y="63" font-size="10" fill="var(--muted)">tight</text><text x="${x0+w}" y="63" font-size="10" text-anchor="end" fill="var(--muted)">loose</text></svg>`;
+  document.getElementById("gauge").innerHTML=s;
+}
+
+function drawCompass(rows){
+  const pts=rows.filter(r=>r.s5!=null&&r.d20!=null).slice(-60);
+  const W=420,H=320,pad=34, mx=Math.max(4,...pts.map(r=>Math.abs(r.d20)))*1.15, my=Math.max(4,...pts.map(r=>Math.abs(r.s5)))*1.15;
+  const X=v=>pad+(v+mx)/(2*mx)*(W-2*pad), Y=v=>H-pad-(v+my)/(2*my)*(H-2*pad), cx=X(0), cy=Y(0);
+  const q=[["Tightening",pad,pad,"--tig"],["Expansion",cx,pad,"--exp"],["Squeeze",pad,cy,"--sqz"],["Easing",cx,cy,"--eas"]];
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cycle compass">`;
+  q.forEach(([n,x,y,c])=>{const w=n==="Tightening"||n==="Squeeze"?cx-pad:W-pad-cx, h=y===pad?cy-pad:H-pad-cy;
+    s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(${c})" opacity=".12"/><text x="${x+w/2}" y="${y+h/2}" font-size="13" font-weight="600" text-anchor="middle" fill="var(${c})" style="font-family:var(--f-body)">${n.toUpperCase()}</text>`;});
+  s+=`<line x1="${pad}" x2="${W-pad}" y1="${cy}" y2="${cy}" stroke="var(--muted)" stroke-width=".8"/><line x1="${cx}" x2="${cx}" y1="${pad}" y2="${H-pad}" stroke="var(--muted)" stroke-width=".8"/>`;
+  s+=`<text x="${W-pad}" y="${cy+14}" font-size="10" text-anchor="end" fill="var(--muted)">4-week change →</text><text x="${cx+5}" y="${pad-8}" font-size="10" fill="var(--muted)">↑ 5-day score</text>`;
+  if(pts.length>1){ s+=`<polyline points="${pts.map(r=>X(r.d20).toFixed(1)+","+Y(r.s5).toFixed(1)).join(" ")}" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-dasharray="3 2"/>`;
+    const a=pts[0]; s+=`<circle cx="${X(a.d20)}" cy="${Y(a.s5)}" r="3" fill="var(--gold)" opacity=".6"/>`;
+    const z=pts[pts.length-1]; s+=`<circle cx="${X(z.d20)}" cy="${Y(z.s5)}" r="7" fill="var(--ink)" stroke="var(--panel)" stroke-width="2"/>
+      <text x="${X(z.d20)+10}" y="${Y(z.s5)-8}" font-size="11" fill="var(--ink)">today</text>`; }
+  s+=`</svg>`; document.getElementById("compass").innerHTML=s;
+}
+
+function drawSignals(S, rows, ids){
+  const last=rows.slice(-60), order=["Macro","Stress","Crypto","Breadth","Hand check"];
+  let html="";
+  order.forEach(g=>{ const list=S.signals.filter(x=>x.group===g); if(!list.length) return;
+    html+=`<div class="group-title">${g==="Hand check"?"Core hand check":g}</div>`;
+    list.forEach(x=>{ const k=ids.indexOf(x.id);
+      const strip=last.map(r=>{const c=r.st[k];return `<i class="${c==="+"?"a":c==="0"?"b":c==="-"?"c":"d"}"></i>`;}).join("");
+      html+=`<div class="sig">${pill(x.state)}<div><div class="nm">${esc(x.signal)}</div><div class="dt">${esc(x.detail)}${x.since?` · since ${fmtDate(x.since)}`:""}</div></div>
+      <div class="val">${fmtVal(x.value,x.unit)}<small>${x.chg_1w==null?"":"1 wk "+sgn(x.chg_1w,Math.min(4,Math.max(0,String(x.value).split(".")[1]?.length||0)))}</small></div>
+      <div class="strip" aria-hidden="true">${strip}</div>
+      <details class="rules"><summary>Rules</summary><span style="color:var(--up)">+1</span> ${esc(x.rule_up)} · <span style="color:var(--dn)">−1</span> ${esc(x.rule_down)} · 0 ${esc(x.rule_zero)}</details></div>`;});
+  });
+  document.getElementById("sigs").innerHTML=html;
+}
+
+function drawIndia(S){
+  const ind=S.signals.filter(x=>x.group==="India"), v=S.india.score;
+  const warn = v!=null && v<=-2;
+  document.getElementById("india").innerHTML=`<div class="eyebrow">India read · scored separately</div>
+    <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:4px 0 8px"><h2>India</h2>
+      <span class="big" style="font-size:2.4rem;color:${v>0?css("--up"):v<0?css("--dn"):css("--neu")}">${v==null?"—":sgn(v,0)}</span><span class="note">of ±4 · coverage ${S.india.coverage}</span></div>
+    <p class="note">${warn?"<b style='color:var(--dn)'>Warning: India is under pressure.</b> The global score missed the India-led falls of 2010, 2024–25 and 2026, so watch this read for India.":
+      v>=2&&(S.phase.name==="Squeeze"||S.phase.name==="Tightening")?"India is holding up while global money is tight: India has decoupled. That is not a global all-clear.":"India and the global read broadly agree."}</p>
+    ${ind.map(x=>`<div style="display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:8px 0"><span>${pill(x.state)} ${esc(x.signal)}</span><span class="mono note">${fmtVal(x.value,x.unit)}</span></div>`).join("")}`;
+}
+
+function setupHistory(rows){
+  let range="1Y";
+  const draw=()=>{
+    const ov=document.getElementById("overlay").value;
+    const end=new Date(rows[rows.length-1].d), start=new Date(end);
+    if(range==="6M") start.setMonth(start.getMonth()-6); else if(range==="1Y") start.setFullYear(start.getFullYear()-1);
+    else if(range==="5Y") start.setFullYear(start.getFullYear()-5); else start.setFullYear(1900);
+    const r=rows.filter(x=>new Date(x.d)>=start && x.s5!=null);
+    const W=1100,H=300,l=36,rt=ov?52:12,t=12,b=26, n=r.length;
+    const lo=Math.min(-6,...r.map(x=>x.s5)), hi=Math.max(6,...r.map(x=>x.s5));
+    const X=i=>l+i/(n-1)*(W-l-rt), Y=v=>t+(hi-v)/(hi-lo)*(H-t-b);
+    let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Score history">`;
+    let i0=0; for(let i=1;i<=n;i++){ if(i===n||r[i].ph!==r[i0].ph){ if(r[i0].ph) s+=`<rect x="${X(i0)}" y="${t}" width="${Math.max(.5,X(Math.min(i,n-1))-X(i0))}" height="${H-t-b}" fill="var(${PHV[r[i0].ph]})" opacity=".18"/>`; i0=i; } }
+    const step=(hi-lo)>14?4:2; for(let v=Math.ceil(lo/step)*step; v<=hi; v+=step){ s+=`<line x1="${l}" x2="${W-rt}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="${v===0?1.2:.6}"/><text x="${l-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="var(--muted)">${v>0?"+"+v:v}</text>`; }
+    const years=new Set(); const tickEvery = n>2000?2:1; r.forEach((x,i)=>{const y=x.d.slice(0,4), m=x.d.slice(5,7);
+      if(range==="All"||range==="5Y"){ if(!years.has(y)&&(+y%tickEvery===0)){years.add(y); s+=`<text x="${X(i)}" y="${H-8}" font-size="11" text-anchor="middle" fill="var(--muted)">${y}</text>`;} }
+      else if(i===0||m!==r[i-1].d.slice(5,7)) s+=`<text x="${X(i)}" y="${H-8}" font-size="11" text-anchor="middle" fill="var(--muted)">${new Date(x.d).toLocaleDateString("en-GB",{month:"short"})}${m==="01"?" "+y.slice(2):""}</text>`; });
+    const stride=Math.max(1,Math.floor(n/1400));
+    s+=`<polyline points="${r.filter((_,i)=>i%stride===0||i===n-1).map((x)=>{const i=r.indexOf(x);return X(i).toFixed(1)+","+Y(x.s5).toFixed(1);}).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`;
+    if(ov){ const vals=r.map(x=>x[ov]).filter(v=>v>0); if(vals.length>1){ const lmin=Math.log(Math.min(...vals)), lmax=Math.log(Math.max(...vals));
+      const Y2=v=>t+(lmax-Math.log(v))/(lmax-lmin||1)*(H-t-b);
+      s+=`<polyline points="${r.map((x,i)=>x[ov]>0&&i%stride===0?X(i).toFixed(1)+","+Y2(x[ov]).toFixed(1):null).filter(Boolean).join(" ")}" fill="none" stroke="var(--gold)" stroke-width="1.2" opacity=".9"/>`;
+      s+=`<text x="${W-rt+6}" y="${t+10}" font-size="10.5" fill="var(--gold)">${document.getElementById("overlay").selectedOptions[0].text}</text><text x="${W-rt+6}" y="${t+24}" font-size="10" fill="var(--muted)">log scale</text>`; } }
+    const z=r[n-1]; s+=`<circle cx="${X(n-1)}" cy="${Y(z.s5)}" r="4" fill="var(--gold)"/>`;
+    s+=`</svg>`; document.getElementById("hist").innerHTML=s;
+  };
+  document.querySelectorAll("[data-range]").forEach(btn=>btn.addEventListener("click",()=>{range=btn.dataset.range;
+    document.querySelectorAll("[data-range]").forEach(b=>b.setAttribute("aria-pressed",b===btn)); draw();}));
+  document.getElementById("overlay").addEventListener("change",draw);
+  draw();
+}
+
+function drawProof(S){
+  const B=S.backtest; const el=document.getElementById("proof");
+  if(!B){ el.innerHTML='<div class="eyebrow">Backtest</div><p class="note">Run <code>python build.py --backtest</code> to add the evidence.</p>'; return; }
+  const T=["T1","T2","T3","T4","T5","T6","T7"], per=[["all","2008–now"],["design","2008–2019"],["test","2020–now"]];
+  const cell=r=>r?`<span class="${r.pass_===true?"ok":r.pass_===false?"bad":""}">${esc(r.result)}${r.pass_===true?" ✓":r.pass_===false?" ✗":""}</span>${r.luck!=null?` <span class="note">luck ${Math.round(r.luck*100)}%</span>`:""}`:"—";
+  const mx=B.matrix, ph=["Expansion","Tightening","Squeeze","Easing"];
+  const vals=Object.values(mx).flatMap(r=>ph.map(p=>r[p]).filter(v=>v!=null)), am=Math.max(...vals.map(Math.abs));
+  const heat=v=>v==null?"":`background:color-mix(in srgb, var(${v>=0?"--up":"--dn"}) ${Math.round(Math.min(1,Math.abs(v)/am)*55)}%, transparent)`;
+  el.innerHTML=`<div class="sec-head"><div><div class="eyebrow">Evidence</div><h2>How the engine did since 2008</h2></div><p>Backtest built ${esc(B.built)} · spec rules, unchanged at Gate 1</p></div>
+  <div class="grid2" style="gap:22px">
+   <div class="tscroll"><table><thead><tr><th>Test</th>${per.map(([,n])=>`<th>${n}</th>`).join("")}</tr></thead><tbody>
+    ${T.map(t=>`<tr><td>${t} · ${esc(B.spec.all[t].name)}</td>${per.map(([k])=>`<td>${cell(B.spec[k][t])}</td>`).join("")}</tr>`).join("")}</tbody></table>
+    <p class="note">“Luck” is how often a random window of the same size passes. T1 and T2 were set too easy in the spec, so a pass there proves little. T5 (better returns in Expansion than Squeeze) passed in every period.</p></div>
+   <div class="tscroll"><table class="heat"><thead><tr><th>Asset</th>${ph.map(p=>`<th class="r">${p}</th>`).join("")}<th class="r">All</th></tr></thead><tbody>
+    ${Object.entries(mx).map(([a,r])=>`<tr><td>${a}</td>${ph.map(p=>`<td class="c" style="${heat(r[p])}">${r[p]==null?"—":sgn(r[p],2)}</td>`).join("")}<td class="c">${r.all==null?"—":sgn(r.all,2)}</td></tr>`).join("")}</tbody></table>
+    <p class="note">Average return over the next month (%) by phase, all years. Easing has been followed by the weakest returns, so the playbook says wait in Easing.</p></div>
+  </div>
+  <details style="margin-top:10px"><summary class="note" style="cursor:pointer">Gate 1 decision and the fixes that were tested</summary>
+   <ul class="note">${S.changes.map(c=>`<li><b>${esc(c.rule)}</b>: ${esc(c.reason)}</li>`).join("")}
+   ${B.candidates.map(c=>`<li>${esc(c.label)}: design years T1 ${esc(c.design.T1)}, T3 ${esc(c.design.T3)}/yr, T4 ${esc(c.design.T4)}, T5 ${esc(c.design.T5)}, T6 ${esc(c.design.T6)}</li>`).join("")}
+   <li>${esc(S.parked)}</li></ul></details>`;
+}
+})();
+</script>
