@@ -1,5 +1,5 @@
 {
- "built": "2026-11-21 18:28 UTC",
+ "built": "2026-11-28 09:37 UTC",
  "episodes": [
   {
    "start": "2007-10-09",
@@ -135,7 +135,7 @@
         "pass_": false
        }
       ],
-      "luck": 0.8372569089048106
+      "luck": 0.8374233128834356
      },
      "T2": {
       "name": "Easing near lows",
@@ -183,7 +183,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.9928205128205129
+      "luck": 0.992827868852459
      },
      "T3": {
       "name": "Phase changes per year",
@@ -697,7 +697,7 @@
         "pass_": false
        }
       ],
-      "luck": 0.7949438202247191
+      "luck": 0.7955182072829131
      },
      "T2": {
       "name": "Easing near lows",
@@ -725,7 +725,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.9887005649717514
+      "luck": 0.9887323943661972
      },
      "T3": {
       "name": "Phase changes per year",
@@ -946,64 +946,64 @@
      "Expansion": 0.54,
      "Tightening": 0.39,
      "Squeeze": 0.93,
-     "Easing": 0.66,
+     "Easing": 0.67,
      "all": 0.64
     },
     "GOLDBEES": {
      "Expansion": 1.54,
      "Tightening": 1.03,
      "Squeeze": 0.82,
-     "Easing": 0.55,
-     "all": 1.12
+     "Easing": 0.42,
+     "all": 1.11
     },
     "SILVERBEES": {
      "Expansion": 2.48,
      "Tightening": 1.69,
      "Squeeze": 0.04,
-     "Easing": -0.04,
-     "all": 1.33
+     "Easing": -0.26,
+     "all": 1.31
     },
     "NIFTYBEES": {
      "Expansion": 1.26,
      "Tightening": 1.2,
      "Squeeze": 0.41,
-     "Easing": 0.15,
-     "all": 0.88
+     "Easing": 0.28,
+     "all": 0.89
     },
     "PSUBNKBEES": {
      "Expansion": 1.88,
      "Tightening": 1.81,
      "Squeeze": 0.62,
-     "Easing": -0.39,
-     "all": 1.26
+     "Easing": -0.2,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.22,
      "Tightening": 1.58,
      "Squeeze": 1.07,
-     "Easing": 0.64,
+     "Easing": 0.65,
      "all": 1.2
     },
     "CPSEETF": {
      "Expansion": 1.99,
      "Tightening": 0.54,
      "Squeeze": 0.39,
-     "Easing": 0.29,
-     "all": 1.02
+     "Easing": 0.34,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 2.1,
      "Tightening": 1.7,
      "Squeeze": 1.88,
-     "Easing": 0.82,
+     "Easing": 0.85,
      "all": 1.83
     },
     "BTC": {
      "Expansion": 4.86,
      "Tightening": 8.1,
      "Squeeze": 6.66,
-     "Easing": 1.76,
-     "all": 5.69
+     "Easing": 1.39,
+     "all": 5.65
     }
    }
   },
@@ -1061,7 +1061,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.7625383828045036
+      "luck": 0.7627811860940695
      },
      "T2": {
       "name": "Easing near lows",
@@ -1109,11 +1109,11 @@
         "pass_": true
        }
       ],
-      "luck": 0.8892307692307693
+      "luck": 0.889344262295082
      },
      "T3": {
       "name": "Phase changes per year",
-      "result": 11.8,
+      "result": 11.7,
       "pass_": false
      },
      "T4": {
@@ -1623,7 +1623,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.8033707865168539
+      "luck": 0.8011204481792717
      },
      "T2": {
       "name": "Easing near lows",
@@ -1651,7 +1651,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.8050847457627118
+      "luck": 0.8056338028169014
      },
      "T3": {
       "name": "Phase changes per year",
@@ -1862,7 +1862,7 @@
      "share": {
       "Expansion": "31%",
       "Tightening": "24%",
-      "Squeeze": "37%",
+      "Squeeze": "36%",
       "Easing": "8%"
      }
     }
@@ -1878,58 +1878,58 @@
     "GOLDBEES": {
      "Expansion": 1.7,
      "Tightening": 0.84,
-     "Squeeze": 0.68,
-     "Easing": 1.01,
-     "all": 1.12
+     "Squeeze": 0.65,
+     "Easing": 0.95,
+     "all": 1.11
     },
     "SILVERBEES": {
      "Expansion": 2.58,
      "Tightening": 1.63,
-     "Squeeze": -0.31,
-     "Easing": 1.11,
-     "all": 1.33
+     "Squeeze": -0.35,
+     "Easing": 1.02,
+     "all": 1.31
     },
     "NIFTYBEES": {
      "Expansion": 1.16,
      "Tightening": 1.35,
-     "Squeeze": 0.24,
-     "Easing": 0.71,
-     "all": 0.88
+     "Squeeze": 0.26,
+     "Easing": 0.76,
+     "all": 0.89
     },
     "PSUBNKBEES": {
      "Expansion": 1.65,
      "Tightening": 2.19,
-     "Squeeze": 0.21,
-     "Easing": 0.89,
-     "all": 1.26
+     "Squeeze": 0.25,
+     "Easing": 0.96,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.03,
      "Tightening": 1.84,
      "Squeeze": 0.7,
-     "Easing": 1.84,
+     "Easing": 1.85,
      "all": 1.2
     },
     "CPSEETF": {
      "Expansion": 1.69,
      "Tightening": 1.23,
-     "Squeeze": 0.48,
-     "Easing": 0.02,
-     "all": 1.02
+     "Squeeze": 0.49,
+     "Easing": 0.04,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 1.86,
      "Tightening": 2.11,
      "Squeeze": 1.72,
-     "Easing": 1.32,
+     "Easing": 1.33,
      "all": 1.83
     },
     "BTC": {
      "Expansion": 6.48,
      "Tightening": 5.11,
-     "Squeeze": 7.12,
-     "Easing": -0.07,
-     "all": 5.69
+     "Squeeze": 7.03,
+     "Easing": -0.22,
+     "all": 5.65
     }
    }
   },
@@ -1988,7 +1988,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.7625383828045036
+      "luck": 0.7627811860940695
      },
      "T2": {
       "name": "Easing near lows",
@@ -2036,7 +2036,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.8892307692307693
+      "luck": 0.889344262295082
      },
      "T3": {
       "name": "Phase changes per year",
@@ -2550,7 +2550,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.8033707865168539
+      "luck": 0.8011204481792717
      },
      "T2": {
       "name": "Easing near lows",
@@ -2578,11 +2578,11 @@
         "pass_": true
        }
       ],
-      "luck": 0.8050847457627118
+      "luck": 0.8056338028169014
      },
      "T3": {
       "name": "Phase changes per year",
-      "result": 8.6,
+      "result": 8.5,
       "pass_": false
      },
      "T4": {
@@ -2799,64 +2799,64 @@
      "Expansion": 0.62,
      "Tightening": 0.51,
      "Squeeze": 0.67,
-     "Easing": 0.93,
+     "Easing": 0.94,
      "all": 0.64
     },
     "GOLDBEES": {
      "Expansion": 1.81,
      "Tightening": 0.64,
-     "Squeeze": 0.86,
-     "Easing": 0.84,
-     "all": 1.12
+     "Squeeze": 0.83,
+     "Easing": 0.8,
+     "all": 1.11
     },
     "SILVERBEES": {
      "Expansion": 2.71,
      "Tightening": 0.81,
-     "Squeeze": 0.24,
-     "Easing": 1.06,
-     "all": 1.33
+     "Squeeze": 0.19,
+     "Easing": 0.98,
+     "all": 1.31
     },
     "NIFTYBEES": {
      "Expansion": 1.24,
      "Tightening": 1.03,
-     "Squeeze": 0.4,
-     "Easing": 0.58,
-     "all": 0.88
+     "Squeeze": 0.43,
+     "Easing": 0.62,
+     "all": 0.89
     },
     "PSUBNKBEES": {
      "Expansion": 1.89,
      "Tightening": 1.65,
-     "Squeeze": 0.47,
-     "Easing": 0.35,
-     "all": 1.26
+     "Squeeze": 0.51,
+     "Easing": 0.41,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.51,
      "Tightening": 1.46,
-     "Squeeze": 0.93,
-     "Easing": 0.27,
+     "Squeeze": 0.92,
+     "Easing": 0.29,
      "all": 1.2
     },
     "CPSEETF": {
      "Expansion": 1.9,
      "Tightening": 1.21,
-     "Squeeze": 0.38,
-     "Easing": -0.17,
-     "all": 1.02
+     "Squeeze": 0.39,
+     "Easing": -0.15,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 2.2,
      "Tightening": 1.8,
      "Squeeze": 1.98,
-     "Easing": 0.47,
+     "Easing": 0.48,
      "all": 1.83
     },
     "BTC": {
      "Expansion": 7.12,
      "Tightening": 6.57,
-     "Squeeze": 6.06,
-     "Easing": -0.45,
-     "all": 5.69
+     "Squeeze": 5.96,
+     "Easing": -0.56,
+     "all": 5.65
     }
    }
   },
@@ -2914,7 +2914,7 @@
         "pass_": false
        }
       ],
-      "luck": 0.8526100307062436
+      "luck": 0.852760736196319
      },
      "T2": {
       "name": "Easing near lows",
@@ -2962,11 +2962,11 @@
         "pass_": true
        }
       ],
-      "luck": 0.9928205128205129
+      "luck": 0.992827868852459
      },
      "T3": {
       "name": "Phase changes per year",
-      "result": 17.5,
+      "result": 17.4,
       "pass_": false
      },
      "T4": {
@@ -3476,7 +3476,7 @@
         "pass_": false
        }
       ],
-      "luck": 0.8314606741573034
+      "luck": 0.8319327731092437
      },
      "T2": {
       "name": "Easing near lows",
@@ -3504,7 +3504,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.9887005649717514
+      "luck": 0.9887323943661972
      },
      "T3": {
       "name": "Phase changes per year",
@@ -3713,10 +3713,10 @@
       "fires_per_year": 3.8
      },
      "share": {
-      "Expansion": "35%",
+      "Expansion": "34%",
       "Tightening": "18%",
-      "Squeeze": "35%",
-      "Easing": "13%"
+      "Squeeze": "36%",
+      "Easing": "12%"
      }
     }
    },
@@ -3725,64 +3725,64 @@
      "Expansion": 0.45,
      "Tightening": 0.35,
      "Squeeze": 0.96,
-     "Easing": 0.81,
+     "Easing": 0.82,
      "all": 0.64
     },
     "GOLDBEES": {
      "Expansion": 1.39,
      "Tightening": 0.85,
      "Squeeze": 1.09,
-     "Easing": 0.73,
-     "all": 1.12
+     "Easing": 0.61,
+     "all": 1.11
     },
     "SILVERBEES": {
      "Expansion": 2.49,
      "Tightening": 1.12,
      "Squeeze": 0.57,
-     "Easing": -0.07,
-     "all": 1.33
+     "Easing": -0.27,
+     "all": 1.31
     },
     "NIFTYBEES": {
      "Expansion": 1.37,
      "Tightening": 1.07,
      "Squeeze": 0.41,
-     "Easing": 0.27,
-     "all": 0.88
+     "Easing": 0.38,
+     "all": 0.89
     },
     "PSUBNKBEES": {
      "Expansion": 2.41,
      "Tightening": 1.39,
      "Squeeze": 0.31,
-     "Easing": -0.17,
-     "all": 1.26
+     "Easing": 0.01,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.32,
      "Tightening": 1.19,
      "Squeeze": 1.37,
-     "Easing": 0.25,
+     "Easing": 0.26,
      "all": 1.2
     },
     "CPSEETF": {
      "Expansion": 2.11,
      "Tightening": 0.58,
      "Squeeze": 0.4,
-     "Easing": 0.05,
-     "all": 1.02
+     "Easing": 0.1,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 2.05,
      "Tightening": 1.64,
      "Squeeze": 2.1,
-     "Easing": 0.49,
+     "Easing": 0.52,
      "all": 1.83
     },
     "BTC": {
      "Expansion": 4.94,
      "Tightening": 8.48,
      "Squeeze": 6.8,
-     "Easing": 0.74,
-     "all": 5.69
+     "Easing": 0.41,
+     "all": 5.65
     }
    }
   },
@@ -3841,7 +3841,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.7911975435005117
+      "luck": 0.7914110429447853
      },
      "T2": {
       "name": "Easing near lows",
@@ -3889,7 +3889,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.9241025641025641
+      "luck": 0.9241803278688525
      },
      "T3": {
       "name": "Phase changes per year",
@@ -4403,7 +4403,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.8314606741573034
+      "luck": 0.8291316526610645
      },
      "T2": {
       "name": "Easing near lows",
@@ -4431,11 +4431,11 @@
         "pass_": true
        }
       ],
-      "luck": 0.884180790960452
+      "luck": 0.8845070422535212
      },
      "T3": {
       "name": "Phase changes per year",
-      "result": 11.8,
+      "result": 11.7,
       "pass_": false
      },
      "T4": {
@@ -4642,8 +4642,8 @@
      "share": {
       "Expansion": "30%",
       "Tightening": "22%",
-      "Squeeze": "38%",
-      "Easing": "10%"
+      "Squeeze": "37%",
+      "Easing": "11%"
      }
     }
    },
@@ -4651,65 +4651,65 @@
     "GILT5YBEES": {
      "Expansion": 0.5,
      "Tightening": 0.27,
-     "Squeeze": 0.88,
+     "Squeeze": 0.89,
      "Easing": 1.05,
      "all": 0.64
     },
     "GOLDBEES": {
      "Expansion": 1.45,
      "Tightening": 0.81,
-     "Squeeze": 0.99,
-     "Easing": 1.04,
-     "all": 1.12
+     "Squeeze": 0.96,
+     "Easing": 0.99,
+     "all": 1.11
     },
     "SILVERBEES": {
      "Expansion": 2.56,
      "Tightening": 1.21,
-     "Squeeze": 0.29,
-     "Easing": 0.81,
-     "all": 1.33
+     "Squeeze": 0.24,
+     "Easing": 0.73,
+     "all": 1.31
     },
     "NIFTYBEES": {
      "Expansion": 1.16,
      "Tightening": 1.47,
-     "Squeeze": 0.35,
-     "Easing": 0.45,
-     "all": 0.88
+     "Squeeze": 0.37,
+     "Easing": 0.49,
+     "all": 0.89
     },
     "PSUBNKBEES": {
      "Expansion": 2.1,
      "Tightening": 2.02,
-     "Squeeze": 0.16,
-     "Easing": 0.3,
-     "all": 1.26
+     "Squeeze": 0.2,
+     "Easing": 0.36,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.05,
      "Tightening": 1.66,
-     "Squeeze": 1.17,
-     "Easing": 0.86,
+     "Squeeze": 1.16,
+     "Easing": 0.87,
      "all": 1.2
     },
     "CPSEETF": {
      "Expansion": 1.89,
      "Tightening": 1.14,
-     "Squeeze": 0.48,
-     "Easing": -0.17,
-     "all": 1.02
+     "Squeeze": 0.49,
+     "Easing": -0.15,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 1.81,
      "Tightening": 2.09,
      "Squeeze": 2.0,
-     "Easing": 0.83,
+     "Easing": 0.84,
      "all": 1.83
     },
     "BTC": {
      "Expansion": 6.5,
      "Tightening": 5.53,
-     "Squeeze": 7.71,
-     "Easing": -1.89,
-     "all": 5.69
+     "Squeeze": 7.62,
+     "Easing": -2.01,
+     "all": 5.65
     }
    }
   },
@@ -4769,7 +4769,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.65527950310559
+      "luck": 0.6535677352637022
      },
      "T2": {
       "name": "Easing near lows",
@@ -4817,7 +4817,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.828838174273859
+      "luck": 0.8300518134715026
      },
      "T3": {
       "name": "Phase changes per year",
@@ -4846,7 +4846,7 @@
        },
        "BTC": {
         "expansion": 43.6,
-        "squeeze": 4.7,
+        "squeeze": 4.6,
         "pass_": true
        },
        "GOLD": {
@@ -5331,7 +5331,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.6825842696629213
+      "luck": 0.6778711484593838
      },
      "T2": {
       "name": "Easing near lows",
@@ -5359,7 +5359,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.7627118644067796
+      "luck": 0.7661971830985915
      },
      "T3": {
       "name": "Phase changes per year",
@@ -5388,12 +5388,12 @@
        },
        "BTC": {
         "expansion": 38.3,
-        "squeeze": 1.3,
+        "squeeze": 1.1,
         "pass_": true
        },
        "GOLD": {
         "expansion": 4.6,
-        "squeeze": 2.4,
+        "squeeze": 2.3,
         "pass_": true
        }
       }
@@ -5568,7 +5568,7 @@
       "fires_per_year": 3.8
      },
      "share": {
-      "Expansion": "36%",
+      "Expansion": "35%",
       "Tightening": "23%",
       "Squeeze": "33%",
       "Easing": "9%"
@@ -5580,64 +5580,64 @@
      "Expansion": 0.43,
      "Tightening": 0.44,
      "Squeeze": 0.96,
-     "Easing": 0.81,
+     "Easing": 0.82,
      "all": 0.63
     },
     "GOLDBEES": {
      "Expansion": 0.99,
      "Tightening": 1.58,
      "Squeeze": 1.36,
-     "Easing": -0.19,
-     "all": 1.13
+     "Easing": -0.37,
+     "all": 1.12
     },
     "SILVERBEES": {
      "Expansion": 1.5,
      "Tightening": 1.99,
-     "Squeeze": 1.1,
-     "Easing": -0.18,
-     "all": 1.34
+     "Squeeze": 1.11,
+     "Easing": -0.48,
+     "all": 1.32
     },
     "NIFTYBEES": {
      "Expansion": 1.09,
      "Tightening": 1.01,
      "Squeeze": 0.62,
-     "Easing": 0.68,
-     "all": 0.89
+     "Easing": 0.84,
+     "all": 0.91
     },
     "PSUBNKBEES": {
      "Expansion": 1.34,
      "Tightening": 2.94,
      "Squeeze": 0.3,
-     "Easing": 0.24,
-     "all": 1.26
+     "Easing": 0.47,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.37,
      "Tightening": 1.05,
-     "Squeeze": 0.72,
-     "Easing": 2.16,
+     "Squeeze": 0.73,
+     "Easing": 2.12,
      "all": 1.16
     },
     "CPSEETF": {
      "Expansion": 1.74,
      "Tightening": 1.18,
-     "Squeeze": 0.39,
-     "Easing": -0.24,
-     "all": 1.02
+     "Squeeze": 0.4,
+     "Easing": -0.18,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 1.88,
      "Tightening": 1.85,
      "Squeeze": 1.81,
-     "Easing": 0.99,
+     "Easing": 1.01,
      "all": 1.78
     },
     "BTC": {
      "Expansion": 11.03,
      "Tightening": 0.76,
-     "Squeeze": 4.94,
-     "Easing": -2.95,
-     "all": 5.69
+     "Squeeze": 4.95,
+     "Easing": -3.29,
+     "all": 5.65
     }
    }
   },
@@ -5698,7 +5698,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.65527950310559
+      "luck": 0.6535677352637022
      },
      "T2": {
       "name": "Easing near lows",
@@ -5746,7 +5746,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.828838174273859
+      "luck": 0.8300518134715026
      },
      "T3": {
       "name": "Phase changes per year",
@@ -5775,7 +5775,7 @@
        },
        "BTC": {
         "expansion": 44.5,
-        "squeeze": 3.4,
+        "squeeze": 3.3,
         "pass_": true
        },
        "GOLD": {
@@ -6260,7 +6260,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.6825842696629213
+      "luck": 0.6778711484593838
      },
      "T2": {
       "name": "Easing near lows",
@@ -6288,7 +6288,7 @@
         "pass_": true
        }
       ],
-      "luck": 0.7627118644067796
+      "luck": 0.7661971830985915
      },
      "T3": {
       "name": "Phase changes per year",
@@ -6317,19 +6317,19 @@
        },
        "BTC": {
         "expansion": 38.5,
-        "squeeze": -0.3,
+        "squeeze": -0.5,
         "pass_": true
        },
        "GOLD": {
         "expansion": 4.4,
-        "squeeze": 1.6,
+        "squeeze": 1.5,
         "pass_": true
        }
       }
      },
      "T6": {
       "name": "Playbook cells agree with returns",
-      "result": "14/23",
+      "result": "15/23",
       "pass_": false,
       "cells": [
        {
@@ -6342,7 +6342,7 @@
         "asset": "GILT5YBEES",
         "phase": "Easing",
         "stance": "Favour",
-        "ok": false
+        "ok": true
        },
        {
         "asset": "GOLDBEES",
@@ -6509,64 +6509,64 @@
      "Expansion": 0.54,
      "Tightening": 0.57,
      "Squeeze": 0.88,
-     "Easing": 0.32,
+     "Easing": 0.33,
      "all": 0.63
     },
     "GOLDBEES": {
      "Expansion": 0.96,
      "Tightening": 1.48,
-     "Squeeze": 1.42,
-     "Easing": 0.17,
-     "all": 1.13
+     "Squeeze": 1.43,
+     "Easing": 0.03,
+     "all": 1.12
     },
     "SILVERBEES": {
      "Expansion": 1.39,
      "Tightening": 1.67,
-     "Squeeze": 1.3,
-     "Easing": 0.57,
-     "all": 1.34
+     "Squeeze": 1.31,
+     "Easing": 0.31,
+     "all": 1.32
     },
     "NIFTYBEES": {
      "Expansion": 0.96,
      "Tightening": 0.82,
      "Squeeze": 0.75,
-     "Easing": 1.24,
-     "all": 0.89
+     "Easing": 1.36,
+     "all": 0.91
     },
     "PSUBNKBEES": {
      "Expansion": 0.9,
      "Tightening": 2.11,
      "Squeeze": 0.81,
-     "Easing": 2.12,
-     "all": 1.26
+     "Easing": 2.28,
+     "all": 1.27
     },
     "ITBEES": {
      "Expansion": 1.56,
      "Tightening": 1.56,
-     "Squeeze": 0.35,
-     "Easing": 1.26,
+     "Squeeze": 0.36,
+     "Easing": 1.24,
      "all": 1.16
     },
     "CPSEETF": {
      "Expansion": 0.93,
      "Tightening": 1.19,
-     "Squeeze": 0.32,
-     "Easing": 2.8,
-     "all": 1.02
+     "Squeeze": 0.33,
+     "Easing": 2.81,
+     "all": 1.03
     },
     "MON100": {
      "Expansion": 1.75,
      "Tightening": 2.45,
      "Squeeze": 1.37,
-     "Easing": 1.7,
+     "Easing": 1.71,
      "all": 1.78
     },
     "BTC": {
      "Expansion": 10.72,
      "Tightening": 4.41,
-     "Squeeze": 2.62,
-     "Easing": -0.49,
-     "all": 5.69
+     "Squeeze": 2.63,
+     "Easing": -0.84,
+     "all": 5.65
     }
    }
   }
@@ -6607,22 +6607,22 @@
    },
    "2020-now": {
     "\u2264 \u22124": {
-     "days": 209,
+     "days": 210,
      "SPX": 3.3,
      "NIFTY": 3.8,
      "BTC": 11.2
     },
     "\u22124 to \u22121": {
-     "days": 431,
+     "days": 437,
      "SPX": -0.3,
      "NIFTY": -0.7,
-     "BTC": 0.4
+     "BTC": 0.5
     },
     "\u22121 to +1": {
-     "days": 351,
-     "SPX": 2.1,
-     "NIFTY": 1.9,
-     "BTC": 4.9
+     "days": 349,
+     "SPX": 2.0,
+     "NIFTY": 2.0,
+     "BTC": 4.4
     },
     "+1 to +4": {
      "days": 531,
@@ -6670,19 +6670,19 @@
   },
   "direction": {
    "rising": {
-    "days": 1254,
-    "SPX": 2.7,
-    "NIFTY": 3.1,
-    "BTC": 21.3
+    "days": 1253,
+    "SPX": 2.6,
+    "NIFTY": 3.2,
+    "BTC": 21.0
    },
    "flat": {
-    "days": 2363,
+    "days": 2368,
     "SPX": 2.5,
     "NIFTY": 2.1,
     "BTC": 18.7
    },
    "falling": {
-    "days": 1288,
+    "days": 1289,
     "SPX": 2.7,
     "NIFTY": 2.9,
     "BTC": 21.8
@@ -6691,7 +6691,7 @@
   "short_runs": {
    "runs": 287,
    "under_10": 110,
-   "share_days": 0.094
+   "share_days": 0.095
   }
  }
 }
