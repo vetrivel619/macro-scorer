@@ -1,18 +1,18 @@
 {
- "built": "2026-11-28 09:37 UTC",
+ "built": "2026-11-29 09:39 UTC",
  "series": [
   {
    "name": "ust_2y",
    "source": null,
    "error": null,
-   "new_rows": 1,
+   "new_rows": 0,
    "used_for": "signal us2y",
    "kind": "b",
    "expected_start": "1990",
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4875,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 4,
     "ending": "2007-09-04"
@@ -23,14 +23,14 @@
    "name": "ust_3m",
    "source": null,
    "error": null,
-   "new_rows": 1,
+   "new_rows": 0,
    "used_for": "signal hike",
    "kind": "b",
    "expected_start": "1990",
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4872,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 4,
     "ending": "2007-09-04"
@@ -48,7 +48,7 @@
    "first": "2007-06-01",
    "last": "2026-11-25",
    "rows": 4895,
-   "days_old": 3,
+   "days_old": 4,
    "largest_gap": {
     "days": 4,
     "ending": "2007-09-04"
@@ -66,7 +66,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4906,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -77,14 +77,14 @@
    "name": "real_10y",
    "source": null,
    "error": null,
-   "new_rows": 1,
+   "new_rows": 0,
    "used_for": "signal real10",
    "kind": "b",
    "expected_start": "2003",
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4875,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 4,
     "ending": "2007-09-04"
@@ -102,7 +102,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -120,7 +120,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -138,7 +138,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -156,7 +156,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4908,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -172,8 +172,8 @@
    "kind": "c",
    "expected_start": "2019-09",
    "first": "2019-09-10",
-   "last": "2026-11-28",
-   "rows": 2637,
+   "last": "2026-11-29",
+   "rows": 2638,
    "days_old": 0,
    "largest_gap": {
     "days": 1,
@@ -190,8 +190,8 @@
    "kind": "c",
    "expected_start": "2017",
    "first": "2020-01-01",
-   "last": "2026-11-28",
-   "rows": 2524,
+   "last": "2026-11-29",
+   "rows": 2525,
    "days_old": 0,
    "largest_gap": {
     "days": 1,
@@ -208,8 +208,8 @@
    "kind": "c",
    "expected_start": "2014-09",
    "first": "2014-09-17",
-   "last": "2026-11-28",
-   "rows": 4456,
+   "last": "2026-11-29",
+   "rows": 4457,
    "days_old": 0,
    "largest_gap": {
     "days": 1,
@@ -221,13 +221,13 @@
    "name": "btc_cb",
    "source": null,
    "error": null,
-   "new_rows": 2,
+   "new_rows": 1,
    "used_for": "signal cbprem",
    "kind": "c",
    "expected_start": "2015-07",
    "first": "2015-07-20",
-   "last": "2026-11-29",
-   "rows": 4151,
+   "last": "2026-11-30",
+   "rows": 4152,
    "days_old": -1,
    "largest_gap": {
     "days": 1,
@@ -244,8 +244,8 @@
    "kind": "c",
    "expected_start": "2017-08",
    "first": "2017-08-17",
-   "last": "2026-11-28",
-   "rows": 3391,
+   "last": "2026-11-29",
+   "rows": 3392,
    "days_old": 0,
    "largest_gap": {
     "days": 1,
@@ -264,7 +264,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -282,7 +282,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -293,12 +293,12 @@
    "name": "usdinr",
    "source": null,
    "error": null,
-   "new_rows": 1,
+   "new_rows": 0,
    "used_for": "signal usdinr / INR conversion",
    "kind": "b",
    "expected_start": "2003",
    "first": "2007-06-01",
-   "last": "2026-11-28",
+   "last": "2026-11-29",
    "rows": 5053,
    "days_old": 0,
    "largest_gap": {
@@ -318,7 +318,7 @@
    "first": "2008-03-03",
    "last": "2026-11-27",
    "rows": 4590,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -336,7 +336,7 @@
    "first": "2007-09-17",
    "last": "2026-11-27",
    "rows": 4709,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -354,7 +354,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -372,7 +372,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -390,7 +390,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4904,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -408,7 +408,7 @@
    "first": "2007-06-01",
    "last": "2026-11-27",
    "rows": 4905,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2012-10-31"
@@ -426,7 +426,7 @@
    "first": "2011-01-31",
    "last": "2026-11-27",
    "rows": 3882,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -444,7 +444,7 @@
    "first": "2007-09-17",
    "last": "2026-11-27",
    "rows": 4724,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -462,7 +462,7 @@
    "first": "2011-01-31",
    "last": "2026-11-27",
    "rows": 3882,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -480,7 +480,7 @@
    "first": "2009-01-02",
    "last": "2026-11-27",
    "rows": 4412,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -498,7 +498,7 @@
    "first": "2021-04-07",
    "last": "2026-11-27",
    "rows": 1387,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2021-11-08"
@@ -516,7 +516,7 @@
    "first": "2009-01-02",
    "last": "2026-11-27",
    "rows": 4409,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -534,7 +534,7 @@
    "first": "2022-02-04",
    "last": "2026-11-27",
    "rows": 1187,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2022-04-18"
@@ -552,7 +552,7 @@
    "first": "2009-01-02",
    "last": "2026-11-27",
    "rows": 4410,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -570,7 +570,7 @@
    "first": "2009-01-02",
    "last": "2026-11-27",
    "rows": 4410,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
@@ -588,7 +588,7 @@
    "first": "2020-06-30",
    "last": "2026-11-27",
    "rows": 1588,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 5,
     "ending": "2022-04-18"
@@ -606,7 +606,7 @@
    "first": "2014-03-28",
    "last": "2026-11-27",
    "rows": 3118,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-04-03"
@@ -624,7 +624,7 @@
    "first": "2011-03-29",
    "last": "2026-11-27",
    "rows": 3859,
-   "days_old": 1,
+   "days_old": 2,
    "largest_gap": {
     "days": 6,
     "ending": "2014-10-07"
