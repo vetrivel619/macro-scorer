@@ -96,7 +96,7 @@
     "2020-now": {
      "phase_avg": 0.73,
      "asset_avg": 0.47,
-     "days": 606
+     "days": 597
     }
    },
    "Easing": {
@@ -106,9 +106,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": 0.19,
+     "phase_avg": 0.22,
      "asset_avg": 0.47,
-     "days": 181
+     "days": 191
     }
    }
   },
@@ -144,9 +144,9 @@
      "days": 881
     },
     "2020-now": {
-     "phase_avg": 1.41,
+     "phase_avg": 1.4,
      "asset_avg": 1.45,
-     "days": 606
+     "days": 597
     }
    },
    "Easing": {
@@ -156,9 +156,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -0.43,
+     "phase_avg": -0.37,
      "asset_avg": 1.45,
-     "days": 181
+     "days": 191
     }
    }
   },
@@ -171,7 +171,7 @@
     },
     "2020-now": {
      "phase_avg": 4.18,
-     "asset_avg": 1.96,
+     "asset_avg": 1.95,
      "days": 673
     }
    },
@@ -183,7 +183,7 @@
     },
     "2020-now": {
      "phase_avg": 1.92,
-     "asset_avg": 1.96,
+     "asset_avg": 1.95,
      "days": 323
     }
    },
@@ -194,9 +194,9 @@
      "days": 881
     },
     "2020-now": {
-     "phase_avg": 0.61,
-     "asset_avg": 1.96,
-     "days": 606
+     "phase_avg": 0.63,
+     "asset_avg": 1.95,
+     "days": 597
     }
    },
    "Easing": {
@@ -207,8 +207,8 @@
     },
     "2020-now": {
      "phase_avg": -1.74,
-     "asset_avg": 1.96,
-     "days": 181
+     "asset_avg": 1.95,
+     "days": 191
     }
    }
   },
@@ -221,7 +221,7 @@
     },
     "2020-now": {
      "phase_avg": 1.35,
-     "asset_avg": 1.07,
+     "asset_avg": 1.08,
      "days": 673
     }
    },
@@ -233,7 +233,7 @@
     },
     "2020-now": {
      "phase_avg": 1.6,
-     "asset_avg": 1.07,
+     "asset_avg": 1.08,
      "days": 323
     }
    },
@@ -244,9 +244,9 @@
      "days": 881
     },
     "2020-now": {
-     "phase_avg": 1.02,
-     "asset_avg": 1.07,
-     "days": 606
+     "phase_avg": 0.99,
+     "asset_avg": 1.08,
+     "days": 597
     }
    },
    "Easing": {
@@ -256,9 +256,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -0.72,
-     "asset_avg": 1.07,
-     "days": 181
+     "phase_avg": -0.49,
+     "asset_avg": 1.08,
+     "days": 191
     }
    }
   },
@@ -271,7 +271,7 @@
     },
     "2020-now": {
      "phase_avg": 2.8,
-     "asset_avg": 2.05,
+     "asset_avg": 2.06,
      "days": 673
     }
    },
@@ -283,7 +283,7 @@
     },
     "2020-now": {
      "phase_avg": 2.58,
-     "asset_avg": 2.05,
+     "asset_avg": 2.06,
      "days": 323
     }
    },
@@ -294,9 +294,9 @@
      "days": 823
     },
     "2020-now": {
-     "phase_avg": 1.47,
-     "asset_avg": 2.05,
-     "days": 606
+     "phase_avg": 1.41,
+     "asset_avg": 2.06,
+     "days": 597
     }
    },
    "Easing": {
@@ -306,9 +306,9 @@
      "days": 281
     },
     "2020-now": {
-     "phase_avg": 0.25,
-     "asset_avg": 2.05,
-     "days": 181
+     "phase_avg": 0.57,
+     "asset_avg": 2.06,
+     "days": 191
     }
    }
   },
@@ -344,9 +344,9 @@
      "days": 881
     },
     "2020-now": {
-     "phase_avg": 1.3,
+     "phase_avg": 1.22,
      "asset_avg": 1.21,
-     "days": 606
+     "days": 597
     }
    },
    "Easing": {
@@ -356,9 +356,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -2.21,
+     "phase_avg": -1.75,
      "asset_avg": 1.21,
-     "days": 181
+     "days": 191
     }
    }
   },
@@ -396,7 +396,7 @@
     "2020-now": {
      "phase_avg": 0.76,
      "asset_avg": 1.87,
-     "days": 606
+     "days": 597
     }
    },
    "Easing": {
@@ -406,9 +406,9 @@
      "days": 274
     },
     "2020-now": {
-     "phase_avg": 2.13,
+     "phase_avg": 2.08,
      "asset_avg": 1.87,
-     "days": 181
+     "days": 191
     }
    }
   },
@@ -444,9 +444,9 @@
      "days": 881
     },
     "2020-now": {
-     "phase_avg": 1.52,
+     "phase_avg": 1.25,
      "asset_avg": 2.08,
-     "days": 606
+     "days": 597
     }
    },
    "Easing": {
@@ -456,9 +456,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": 0.95,
+     "phase_avg": 1.83,
      "asset_avg": 2.08,
-     "days": 181
+     "days": 191
     }
    }
   },
@@ -471,7 +471,7 @@
     },
     "2020-now": {
      "phase_avg": 3.57,
-     "asset_avg": 4.15,
+     "asset_avg": 4.14,
      "days": 673
     }
    },
@@ -483,7 +483,7 @@
     },
     "2020-now": {
      "phase_avg": 6.02,
-     "asset_avg": 4.15,
+     "asset_avg": 4.14,
      "days": 323
     }
    },
@@ -494,9 +494,9 @@
      "days": 436
     },
     "2020-now": {
-     "phase_avg": 5.54,
-     "asset_avg": 4.15,
-     "days": 606
+     "phase_avg": 5.48,
+     "asset_avg": 4.14,
+     "days": 597
     }
    },
    "Easing": {
@@ -506,9 +506,9 @@
      "days": 178
     },
     "2020-now": {
-     "phase_avg": -1.64,
-     "asset_avg": 4.15,
-     "days": 181
+     "phase_avg": -1.24,
+     "asset_avg": 4.14,
+     "days": 191
     }
    }
   }
