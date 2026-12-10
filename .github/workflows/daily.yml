@@ -1,6 +1,7 @@
 # Macro Scorer(TM) by Vetrivj - runs the engine in GitHub's cloud. No PC needed.
 #  - every day at 07:30 IST: fetch fresh data, rebuild, update the web page
-#  - "Run workflow" button (works from a phone browser): record the ETF / FII hand checks, then rebuild
+#  - ETF and FII flows are read automatically (DefiLlama, NSDL). "Run workflow" (phone browser) can still
+#    record an optional override tick for either one (counts 7 days), then rebuild
 name: Macro Scorer daily
 
 on:
@@ -9,12 +10,12 @@ on:
   workflow_dispatch:
     inputs:
       etf:
-        description: "BTC ETF flows (Farside Total, last 3 US days): +1 all inflow, -1 all outflow, 0 mixed"
+        description: "Optional override - BTC ETF flows are read automatically. +1 all inflow, -1 all outflow, 0 mixed (3 days)"
         type: choice
         options: ["no change", "+1", "0", "-1"]
         default: "no change"
       fii:
-        description: "FII cash flows (NSE, last 3 sessions): +1 all buying, -1 all selling, 0 mixed"
+        description: "Optional override - FII flows are read automatically. +1 all buying, -1 all selling, 0 mixed (3 days)"
         type: choice
         options: ["no change", "+1", "0", "-1"]
         default: "no change"

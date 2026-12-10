@@ -195,7 +195,7 @@ function render(S,H){
       </div>
       <div id="gauge"></div>
       <div class="next">${p.next_needs?esc(p.next_needs.text)+". ":""}Check <b>${esc(p.cadence)}</b>.
-        ${S.score.s_core!==S.score.s?` Score with your ETF tick: <b>${sgn(S.score.s_core,0)}</b>.`:""}</div>
+        ${S.score.s_core!==S.score.s?` Score with ETF flows: <b>${sgn(S.score.s_core,0)}</b>.`:""}</div>
     </div>
     <div class="panel">
       <div class="sec-head"><div><div class="eyebrow">Cycle compass</div><h2>Where the cycle is</h2></div><p>Dot = today · trail = last 60 trading days</p></div>
@@ -206,9 +206,9 @@ function render(S,H){
   <section class="panel">
     <div class="sec-head"><div><div class="eyebrow">Alarms</div><h2>Turn up and turn down</h2></div>
       <p>Fired = all 3 legs on, started within 14 days · Watch = 2 of 3</p></div>
-    <div class="alarms">${["up","down"].map(k=>{const a=S.alarms[k]; const names={us2y:"2-year yield",dxy:"Dollar (DXY)",etf:"ETF flows (tick)"};
+    <div class="alarms">${["up","down"].map(k=>{const a=S.alarms[k]; const names={us2y:"2-year yield",dxy:"Dollar (DXY)",etf:"ETF flows"};
       return `<div class="alarm"><h3>${k==="up"?"Turn-up · squeeze ending":"Turn-down · good times ending"}<span class="status ${a.status}">${a.status}</span></h3>
-      <ul class="legs">${a.legs.map(l=>`<li><span>${names[l.id]} ${pill(l.state)}</span><span class="mono" style="color:var(--muted)">${l.on?"on since "+fmtDate(l.since):l.state==null?"no tick":"off"}</span></li>`).join("")}</ul></div>`;}).join("")}</div>
+      <ul class="legs">${a.legs.map(l=>`<li><span>${names[l.id]} ${pill(l.state)}</span><span class="mono" style="color:var(--muted)">${l.on?"on since "+fmtDate(l.since):l.state==null?"no data":"off"}</span></li>`).join("")}</ul></div>`;}).join("")}</div>
   </section>
 
   <section class="panel">
@@ -234,14 +234,13 @@ function render(S,H){
   <section class="grid2b">
     <div class="panel" id="india"></div>
     <div class="panel">
-      <div class="eyebrow">Hand checks</div><h2>Your two ticks</h2>
-      <p class="note">These two cannot be read automatically. Check the source, then record your tick on the PC. A tick counts for 7 days.</p>
-      ${[["etf","BTC spot ETF flows","farside.co.uk/btc · column “Total”, last 3 completed US days","https://farside.co.uk/btc/"],["fii","FII flows into India","NSE FII/DII report · cash market, last 3 sessions","https://www.nseindia.com/reports/fii-dii"]].map(([id,nm,src,url])=>{
+      <div class="eyebrow">Flows</div><h2>Read automatically every morning</h2>
+      <p class="note">Both are read from official or public daily data. Nothing to do. If a feed is down, a weaker stand-in fills in and the line below says so. To override, tick from GitHub “Run workflow” (counts for 7 days).</p>
+      ${[["etf","BTC spot ETF flows","DefiLlama · all US spot BTC ETFs, last 3 US trading days","https://defillama.com/etfs"],["fii","FII flows into India","NSDL · FPI equity, stock exchange route, last 3 reporting days","https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx"]].map(([id,nm,src,url])=>{
         const r=S.signals.find(x=>x.id===id); return `<div style="border-top:1px solid var(--line);padding:10px 0;display:grid;gap:6px">
         <div style="display:flex;justify-content:space-between;gap:8px"><b>${nm}</b>${pill(r&&r.state)}</div>
-        <span class="note">${src} · <a href="${url}" target="_blank" rel="noopener">open</a></span>
-        <span><code id="cmd-${id}">python tick.py ${id} +1</code> <button class="copy" data-copy="cmd-${id}">Copy</button>
-        <span class="note">(use −1 / 0 / +1)</span></span></div>`;}).join("")}
+        <span class="mono" style="font-size:.85rem">${esc(r?r.detail:"no data")}</span>
+        <span class="note">${src} · <a href="${url}" target="_blank" rel="noopener">open</a></span></div>`;}).join("")}
     </div>
   </section>
 
@@ -298,10 +297,10 @@ function drawCompass(rows){
 }
 
 function drawSignals(S, rows, ids){
-  const last=rows.slice(-60), order=["Macro","Stress","Crypto","Breadth","Hand check"];
+  const last=rows.slice(-60), order=["Macro","Stress","Crypto","Breadth","Flows"];
   let html="";
   order.forEach(g=>{ const list=S.signals.filter(x=>x.group===g); if(!list.length) return;
-    html+=`<div class="group-title">${g==="Hand check"?"Core hand check":g}</div>`;
+    html+=`<div class="group-title">${g==="Flows"?"Core flows (outside the 12-signal score)":g}</div>`;
     list.forEach(x=>{ const k=ids.indexOf(x.id);
       const strip=last.map(r=>{const c=r.st[k];return `<i class="${c==="+"?"a":c==="0"?"b":c==="-"?"c":"d"}"></i>`;}).join("");
       html+=`<div class="sig">${pill(x.state)}<div><div class="nm">${esc(x.signal)}</div><div class="dt">${esc(x.detail)}${x.since?` · since ${fmtDate(x.since)}`:""}</div></div>

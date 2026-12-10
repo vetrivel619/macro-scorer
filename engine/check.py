@@ -25,7 +25,9 @@ def run(D, rows, today):
     for k in ("etf", "fii"):
         r = next(x for x in rows if x["id"] == k)
         if r["state"] is None:
-            warn.append(f"Hand check '{k}' not ticked in the last 7 days (python tick.py {k} -1|0|+1).")
+            warn.append(f"{r['signal']}: no data (feed down and no stand-in); tick by hand if needed.")
+        elif "stand-in" in (r["detail"] or ""):
+            warn.append(f"{r['signal']}: {r['detail']}.")
     for name in ("vix", "spx", "nifty", "btc"):
         s = D.get(name)
         if s is not None and len(s) > 30:

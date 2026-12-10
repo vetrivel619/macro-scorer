@@ -26,9 +26,11 @@ R = {
     "usdinr": dict(fast=20, slow=50),
     "indiavix": dict(avg=20, low=0.95, high=1.10),
     "nifty":  dict(avg=50, slope=20),
-    # ---- Hand checks
-    "etf":    dict(days=3, valid_days=7),                   # a tick counts for 7 calendar days
-    "fii":    dict(days=3, valid_days=7),
+    # ---- Flows (read automatically since 2026-12; a hand tick still overrides for valid_days)
+    "etf":    dict(days=3, valid_days=7, series="etf_flows", stale_days=3, px_band=3,
+                   source="DefiLlama", proxy="BTC 3-day move beyond 3% and Coinbase premium agree"),
+    "fii":    dict(days=3, valid_days=7, series="fii_flows", stale_days=3, px_band=1.5, fx_band=0.5,
+                   source="NSDL", proxy="Nifty 3-day move beyond 1.5% and rupee 3-day move beyond 0.5% agree"),
 }
 
 # id -> (group, name, unit, decimals)
@@ -45,15 +47,15 @@ META = {
     "btc155":  ("Crypto", "BTC vs 155-day average", "$", 0),
     "cbprem":  ("Crypto", "Coinbase premium (7-day avg)", "%", 3),
     "breadth": ("Breadth", "Equal-weight vs S&P 500 (RSP ÷ SPY)", "", 4),
-    "etf":     ("Hand check", "BTC spot ETF flows", "", 0),
+    "etf":     ("Flows", "BTC spot ETF flows (daily net)", "$m", 0),
     "usdinr":  ("India", "USD / INR", "₹", 2),
     "indiavix": ("India", "India VIX", "", 2),
     "nifty":   ("India", "Nifty 50 trend", "", 0),
-    "fii":     ("India", "FII flows into India", "", 0),
+    "fii":     ("India", "FII flows into India (equity net)", "₹ cr", 0),
 }
 
 CORE_AUTO = ["us2y", "hike", "dxy", "real10", "wti", "credit", "vix", "funding", "stable", "btc155", "cbprem", "breadth"]
-CORE_HAND = ["etf"]
+CORE_HAND = ["etf"]          # name kept: the ETF signal sits outside the 12-signal score (s_core + alarm only)
 INDIA_AUTO = ["usdinr", "indiavix", "nifty"]
 INDIA_HAND = ["fii"]
 ALL = CORE_AUTO + CORE_HAND + INDIA_AUTO + INDIA_HAND
@@ -104,10 +106,10 @@ _TEXT = {
                  "Near its normal level"),
     "nifty": ("Above its {avg}-day avg and the avg is higher than {slope} days ago",
               "Below its {avg}-day avg and the avg is lower than {slope} days ago", "Price and slope disagree"),
-    "etf": ("Last {days} completed US days all net inflow (Farside Total)",
-            "Last {days} completed US days all net outflow", "Mixed days"),
-    "fii": ("Last {days} NSE sessions all FII net buying (cash)", "Last {days} NSE sessions all FII net selling",
-            "Mixed sessions"),
+    "etf": ("Last {days} US trading days all net inflow (all US spot BTC ETFs, {source})",
+            "Last {days} US trading days all net outflow", "Mixed days"),
+    "fii": ("Last {days} reporting days all FPI net buying of equity on the exchanges ({source})",
+            "Last {days} reporting days all FPI net selling", "Mixed days"),
 }
 
 
@@ -126,6 +128,13 @@ CHANGES = [
     dict(date="2026-11-21", gate="Gate 1", rule="playbook", old="spec chapter 8 hypothesis", new="measured (M5)",
          reason="Spec chapter 8: cells the data contradicts are changed before go-live. T6 was 14/23.",
          evidence="See out/playbook.json."),
+    dict(date="2026-12-10", gate="Ops", rule="etf, fii hand checks", old="hand tick (Farside / NSE)",
+         new="automatic: DefiLlama ETF flows / NSDL FPI equity (stock exchange route); tick = optional override",
+         reason="V could not tick every day. Same 3-day all-in / all-out rule, read from a daily feed. "
+                "If a feed fails, a stand-in fills the days after its last reading.",
+         evidence="Scoring and phases use only the 12 automatic core signals, so the backtest tests T1-T7 are "
+                  "unchanged. Stand-ins vs the real call: ETF agree 54% (always-0 50%), opposite 0.1%; "
+                  "FII agree 50% (always-0 46%), opposite 0.9%. Weak, so used only as a fallback."),
 ]
 CONFIRM_DAYS = 10      # a phase younger than this is shown as 'unconfirmed'
 PARKED = "Option 3 (phase redesign) parked by V; to be tested later on live data the engine has not seen."

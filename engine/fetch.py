@@ -23,15 +23,16 @@ OUT = ROOT / "out"
 START = pd.Timestamp("2007-06-01")      # backtest starts Jan 2008; extra months warm up 155-day averages
 OVERLAP_DAYS = 14                       # refetch this many recent days on every update
 UA = {"User-Agent": "Mozilla/5.0"}
+UA_TOOL = {"User-Agent": "macro-scorer/1.0 (once-a-day research build)"}   # honest name; DefiLlama and NSDL refuse the bare "Mozilla/5.0"
 TODAY = pd.Timestamp(datetime.now(timezone.utc).date())
 
 
 # ---------------------------------------------------------------- http
-def get(url, params=None, tries=3, timeout=45):
+def get(url, params=None, tries=3, timeout=45, headers=None):
     last = None
     for i in range(tries):
         try:
-            r = requests.get(url, params=params, headers=UA, timeout=timeout)
+            r = requests.get(url, params=params, headers=headers or UA, timeout=timeout)
             r.raise_for_status()
             return r
         except Exception as e:  # noqa: BLE001
@@ -210,6 +211,67 @@ def stablecoins(start):
     return clean(s)
 
 
+def defillama_etf_flows(start):
+    """US spot Bitcoin ETF daily net flow, $ million (all funds; DefiLlama ETF page, history from Jan 2024).
+    The page embeds its full flow table as JSON; no key needed."""
+    import re
+    t = get("https://defillama.com/etfs", headers=UA_TOOL).text
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)
+    if not m:
+        raise RuntimeError("DefiLlama ETF page: data block not found (page layout changed?)")
+    flows = json.loads(m.group(1))["props"]["pageProps"]["flows"]["data"]["flows"]
+    s = pd.Series({pd.to_datetime(int(r["date"]), unit="s"): r.get("Bitcoin") for r in flows.values()}) / 1e6
+    return clean(s)
+
+
+NSDL_ARCHIVE = "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx"
+
+
+def _nsdl_num(x):
+    x = x.replace(",", "").strip()
+    v = float(x.strip("()"))
+    return -v if x.startswith("(") else v
+
+
+def _nsdl_month(sess, day):
+    """Daily FPI equity net (Rs crore) for the month of `day`, reporting dates 1st..day (NSDL Archive report).
+    From 2012-ish NSDL splits equity into 'Stock Exchange' and 'Primary market & others': the exchange line is used.
+    Earlier months have one 'Equity' line (exchange + primary together)."""
+    import html
+    import re
+    t = sess.get(NSDL_ARCHIVE, headers=UA_TOOL, timeout=45)
+    t.raise_for_status()
+    f = {m.group(1): html.unescape(m.group(2)) for m in
+         re.finditer(r'<input type="hidden" name="([^"]+)" id="[^"]*" value="([^"]*)"', t.text)}
+    d = pd.Timestamp(day).strftime("%d-%b-%Y")
+    f.update(__EVENTTARGET="btnSubmit1", __EVENTARGUMENT="", hdnDate=d, txtDate=d)
+    r = sess.post(NSDL_ARCHIVE, data=f, headers=UA_TOOL, timeout=45)
+    r.raise_for_status()
+    txt = re.sub(r"<script.*?</script>", "", r.text, flags=re.S)
+    txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt)))
+    if "Daily Trends in FPI Investments" not in txt:
+        raise RuntimeError(f"NSDL {d}: report table not found")
+    n = r"([\d,.()]+)"
+    rows = re.findall(rf"(\d{{2}}-[A-Z][a-z]{{2}}-\d{{4}}) Equity Stock Exchange {n} {n} {n}", txt)
+    if not rows:
+        rows = re.findall(rf"(\d{{2}}-[A-Z][a-z]{{2}}-\d{{4}}) Equity {n} {n} {n}", txt)
+    return {pd.to_datetime(a, format="%d-%b-%Y"): _nsdl_num(net) for a, _, _, net in rows}
+
+
+def nsdl_fii(start):
+    """FPI net investment in Indian equity via the stock exchanges, Rs crore per reporting day (NSDL, official).
+    One request per month; a reporting date covers FPI trades up to the previous trading day."""
+    sess = requests.Session()
+    rows = {}
+    m = pd.Timestamp(start).to_period("M")
+    while m <= TODAY.to_period("M"):
+        day = min(m.to_timestamp(how="end").normalize(), TODAY)
+        rows.update(_nsdl_month(sess, day))
+        m += 1
+        time.sleep(1.0)
+    return clean(pd.Series(rows))
+
+
 def despike(s, window=11, limit=3.0):
     """Drop isolated bad prints: points more than `limit`x away from the centred rolling median.
     Used on ETF prices, where Yahoo leaves 1-2 unadjusted days around unit splits."""
@@ -259,13 +321,15 @@ SERIES = {
     "btc":       (yahoo("BTC-USD"), "c", "signal btc155 / asset BTC", "2014-09"),
     "btc_cb":    (coinbase_btc, "c", "signal cbprem", "2015-07"),
     "btc_off":   (first_ok(("Binance", binance_btc), ("Hyperliquid", hyperliquid_btc)), "c", "signal cbprem", "2017-08"),
+    "etf_flows": (defillama_etf_flows, "b", "signal etf (auto, replaces hand check)", "2024-01"),
     # --- breadth
-    "rsp":       (yahoo("RSP", adjusted=True), "b", "signal breadth", "2003"),
+    "rsp":      (yahoo("RSP", adjusted=True), "b", "signal breadth", "2003"),
     "spy":       (yahoo("SPY", adjusted=True), "b", "signal breadth", "1993"),
     # --- India
     "usdinr":    (yahoo("INR=X"), "b", "signal usdinr / INR conversion", "2003"),
     "indiavix":  (yahoo("^INDIAVIX"), "b", "signal indiavix", "2008-03"),
     "nifty":     (yahoo("^NSEI"), "b", "signal nifty / proxy NIFTYBEES", "2007-09"),
+    "fii_flows": (nsdl_fii, "b", "signal fii (auto, replaces hand check)", "2007-06"),
     # --- reference prices (test episodes, overlays)
     "spx":       (yahoo("^GSPC"), "b", "backtest episodes", "1985"),
     "gold":      (yahoo("GC=F"), "b", "proxy GOLDBEES / overlay", "2000"),

@@ -179,24 +179,84 @@ def read_manual():
     return df.sort_values("date")
 
 
-def s_hand(sid):
+# ---------------------------------------------------------------- flows (automatic, tick = optional override)
+def _three(x, need=3):
+    """+1 if the last `need` values are all > 0, -1 if all < 0, else 0 (on x's own dates)."""
+    up = (x > 0).astype(int).rolling(need).sum() == need
+    dn = (x < 0).astype(int).rolling(need).sum() == need
+    return tri(up, dn, x.rolling(need).mean())
+
+
+def _band(x, b):
+    return tri(x > b, x < -b, x)
+
+
+def _onto(cal, s, limit=FFILL_DAYS):
+    return s.reindex(s.index.union(cal)).ffill(limit=limit).reindex(cal)
+
+
+def s_flow(sid):
+    """Daily state from the real flow series; if that source is down, a stand-in fills the days after its
+    last reading; a hand tick within its valid days overrides both. Returns states on business days."""
     def f(D, p=R[sid]):
-        df = read_manual()
-        df = df[df["signal"] == sid]
-        if df.empty:
-            empty = pd.Series(dtype="float64")
-            return empty, empty, lambda i: "no tick recorded"
-        ticks = df.drop_duplicates("date", keep="last").set_index("date")["value"].astype(float)
-        idx = pd.date_range(ticks.index.min(), pd.Timestamp.today().normalize(), freq="D")
-        st = ticks.reindex(idx).ffill(limit=p["valid_days"] - 1)   # a tick counts for valid_days
-        return st, st, lambda i: "hand check (tick)"
+        real = D.get(p["series"])
+        cal = pd.bdate_range(CAL_START, pd.Timestamp.today().normalize())
+        if real is None or real.empty:
+            st_real, last = pd.Series(np.nan, index=cal), None
+        else:
+            st_real, last = _onto(cal, _three(real, p["days"]), p["stale_days"]), real.index[-1]
+        # stand-in (only after the real series ends; history keeps the real data only)
+        if sid == "etf":
+            px = _onto(cal, D["btc"], 3)
+            prem = _onto(cal, (D["btc_cb"] / D["btc_off"] - 1) * 100, 3)
+            a, b = _band(px.pct_change(3, fill_method=None) * 100, p["px_band"]), _three(prem, p["days"])
+        else:
+            n = _onto(cal, D["nifty"], 3).shift(1)             # NSDL reporting day = trades up to the day before
+            u = _onto(cal, D["usdinr"], 3).shift(1)
+            a = _band(n.pct_change(3, fill_method=None) * 100, p["px_band"])
+            b = _band(-u.pct_change(3, fill_method=None) * 100, p["fx_band"])
+        proxy = a.where(a == b, 0.0).where(a.notna() & b.notna())
+        after = cal > (last if last is not None else pd.Timestamp.min)
+        st = st_real.copy()
+        src = pd.Series("real", index=cal)
+        fill = st.isna() & after
+        st[fill], src[fill] = proxy[fill], "stand-in"
+        # hand tick override
+        ticks = read_manual()
+        ticks = ticks[ticks["signal"] == sid]
+        if not ticks.empty:
+            t = ticks.drop_duplicates("date", keep="last").set_index("date")["value"].astype(float)
+            days = pd.date_range(t.index.min(), cal[-1], freq="D")
+            t = t.reindex(days).ffill(limit=p["valid_days"] - 1).reindex(cal)
+            st[t.notna()], src[t.notna()] = t[t.notna()], "your tick"
+        src[st.isna()] = "no data"
+        value = real.reindex(cal) if real is not None else pd.Series(np.nan, index=cal)
+        value = value.where(value.index <= (last or cal[0]))
+        unit = "$m" if sid == "etf" else "₹ cr"
+
+        def detail(i):
+            d = cal[min(i, len(cal) - 1)]
+            s = src.iloc[-1]
+            if s == "real" and real is not None:
+                tail = real[real.index <= d].tail(p["days"])
+                vals = ", ".join(f"{v:+,.0f}" for v in tail)
+                return f"last {p['days']} days {vals} {unit} ({p['source']})"
+            if s == "stand-in":
+                return (f"{p['source']} not updated since {last.date() if last is not None else '-'}: "
+                        f"stand-in ({p['proxy']}); weak, see Blueprint")
+            if s == "your tick":
+                return "your hand tick (overrides the automatic reading for 7 days)"
+            return "no data"
+        st = st.where(st.notna())
+        st.attrs["source"] = src
+        return value, st, detail
     return f
 
 
 FUNCS = {"us2y": s_us2y, "hike": s_hike, "dxy": s_dxy, "real10": s_real10, "wti": s_wti, "credit": s_credit,
          "vix": s_vix, "funding": s_funding, "stable": s_stable, "btc155": s_btc155, "cbprem": s_cbprem,
-         "breadth": s_breadth, "etf": s_hand("etf"), "usdinr": s_usdinr, "indiavix": s_indiavix,
-         "nifty": s_nifty, "fii": s_hand("fii")}
+         "breadth": s_breadth, "etf": s_flow("etf"), "usdinr": s_usdinr, "indiavix": s_indiavix,
+         "nifty": s_nifty, "fii": s_flow("fii")}
 
 
 # ---------------------------------------------------------------- since + build
