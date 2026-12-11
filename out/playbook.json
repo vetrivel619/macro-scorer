@@ -108,7 +108,7 @@
     "2020-now": {
      "phase_avg": 0.22,
      "asset_avg": 0.47,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -156,9 +156,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -0.71,
+     "phase_avg": -0.75,
      "asset_avg": 1.4,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -171,7 +171,7 @@
     },
     "2020-now": {
      "phase_avg": 4.18,
-     "asset_avg": 1.88,
+     "asset_avg": 1.87,
      "days": 673
     }
    },
@@ -183,7 +183,7 @@
     },
     "2020-now": {
      "phase_avg": 1.92,
-     "asset_avg": 1.88,
+     "asset_avg": 1.87,
      "days": 323
     }
    },
@@ -195,7 +195,7 @@
     },
     "2020-now": {
      "phase_avg": 0.63,
-     "asset_avg": 1.88,
+     "asset_avg": 1.87,
      "days": 597
     }
    },
@@ -206,9 +206,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -2.23,
-     "asset_avg": 1.88,
-     "days": 198
+     "phase_avg": -2.31,
+     "asset_avg": 1.87,
+     "days": 199
     }
    }
   },
@@ -256,9 +256,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -0.29,
+     "phase_avg": -0.28,
      "asset_avg": 1.09,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -306,9 +306,9 @@
      "days": 281
     },
     "2020-now": {
-     "phase_avg": 0.96,
+     "phase_avg": 0.97,
      "asset_avg": 2.1,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -356,9 +356,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": -1.54,
+     "phase_avg": -1.49,
      "asset_avg": 1.23,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -406,9 +406,9 @@
      "days": 274
     },
     "2020-now": {
-     "phase_avg": 2.03,
+     "phase_avg": 2.02,
      "asset_avg": 1.87,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -456,9 +456,9 @@
      "days": 289
     },
     "2020-now": {
-     "phase_avg": 1.8,
+     "phase_avg": 1.78,
      "asset_avg": 2.07,
-     "days": 198
+     "days": 199
     }
    }
   },
@@ -471,7 +471,7 @@
     },
     "2020-now": {
      "phase_avg": 3.57,
-     "asset_avg": 3.99,
+     "asset_avg": 3.97,
      "days": 673
     }
    },
@@ -483,7 +483,7 @@
     },
     "2020-now": {
      "phase_avg": 6.02,
-     "asset_avg": 3.99,
+     "asset_avg": 3.97,
      "days": 323
     }
    },
@@ -495,7 +495,7 @@
     },
     "2020-now": {
      "phase_avg": 5.48,
-     "asset_avg": 3.99,
+     "asset_avg": 3.97,
      "days": 597
     }
    },
@@ -506,9 +506,9 @@
      "days": 178
     },
     "2020-now": {
-     "phase_avg": -2.42,
-     "asset_avg": 3.99,
-     "days": 198
+     "phase_avg": -2.56,
+     "asset_avg": 3.97,
+     "days": 199
     }
    }
   }
