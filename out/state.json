@@ -2,15 +2,15 @@
  "product": "Macro Scorer™",
  "author": "Vetrivj",
  "version": "2.0",
- "built": "2026-12-11 17:22 UTC",
+ "built": "2026-12-12 16:15 UTC",
  "asof": "2026-12-11",
  "coverage": "12/12",
  "score": {
-  "s": -3.0,
-  "s_auto": -3,
-  "s_core": -3.0,
-  "s5": -3.6,
-  "d20": -2.2,
+  "s": -2.0,
+  "s_auto": -2,
+  "s_core": -2.0,
+  "s5": -3.4,
+  "d20": -2.0,
   "strength": "mild"
  },
  "phase": {
@@ -24,9 +24,9 @@
    "measure": "4-week change",
    "verb": "rise to",
    "target": 2.0,
-   "now": -2.2,
-   "gap": 4.2,
-   "text": "Easing needs the 4-week change to rise to +2 (now -2.2)"
+   "now": -2.0,
+   "gap": 4.0,
+   "text": "Easing needs the 4-week change to rise to +2 (now -2.0)"
   },
   "cadence": "every morning"
  },
@@ -36,9 +36,9 @@
    "legs": [
     {
      "id": "us2y",
-     "state": -1,
+     "state": 0,
      "on": false,
-     "since": "2026-11-27"
+     "since": "2026-12-11"
     },
     {
      "id": "dxy",
@@ -55,13 +55,13 @@
    ]
   },
   "down": {
-   "status": "Watch",
+   "status": "Off",
    "legs": [
     {
      "id": "us2y",
-     "state": -1,
-     "on": true,
-     "since": "2026-11-27"
+     "state": 0,
+     "on": false,
+     "since": "2026-12-11"
     },
     {
      "id": "dxy",
@@ -88,14 +88,14 @@
    "id": "us2y",
    "group": "Macro",
    "signal": "US 2-year yield",
-   "state": -1,
-   "value": 4.78,
+   "state": 0,
+   "value": 4.74,
    "unit": "%",
-   "as_of": "2026-12-10",
-   "since": "2026-11-27",
-   "days_in_state": 13,
-   "chg_1w": -0.08,
-   "detail": "20-day high 4.88%, low 4.61%, avg 4.77%",
+   "as_of": "2026-12-11",
+   "since": "2026-12-11",
+   "days_in_state": 0,
+   "chg_1w": -0.05,
+   "detail": "20-day high 4.88%, low 4.61%, avg 4.76%",
    "rule_up": "2Y ≤ 20-day high − 0.15 and below its 20-day avg",
    "rule_down": "2Y ≥ 20-day low + 0.15 and above its 20-day avg",
    "rule_zero": "Range-bound: the Fed is not being repriced"
@@ -105,13 +105,13 @@
    "group": "Macro",
    "signal": "Fed path pricing (3M bill − Fed funds)",
    "state": -1,
-   "value": 22.0,
+   "value": 23.0,
    "unit": "bp",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "since": "2026-06-03",
-   "days_in_state": 190,
-   "chg_1w": -23.0,
-   "detail": "3M bill 4.36% vs Fed funds 4.14%",
+   "days_in_state": 191,
+   "chg_1w": -22.0,
+   "detail": "3M bill 4.37% vs Fed funds 4.14%",
    "rule_up": "Gap below -10 bp (a cut is priced)",
    "rule_down": "Gap above +15 bp (a hike is priced)",
    "rule_zero": "-10 to +15 bp: the Fed is expected to hold"
@@ -121,12 +121,12 @@
    "group": "Macro",
    "signal": "Dollar index (DXY)",
    "state": -1,
-   "value": 105.47,
+   "value": 105.51,
    "unit": "",
    "as_of": "2026-12-11",
    "since": "2026-09-23",
    "days_in_state": 79,
-   "chg_1w": 0.57,
+   "chg_1w": 0.61,
    "detail": "50-day avg 102.98, 60-day high 105.67, low 100.22",
    "rule_up": "Below its 50-day avg and ≥ 2% under its 60-day high",
    "rule_down": "Above its 50-day avg and ≥ 2% over its 60-day low",
@@ -137,12 +137,12 @@
    "group": "Macro",
    "signal": "10-year real yield",
    "state": 1,
-   "value": 2.8,
+   "value": 2.79,
    "unit": "%",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "since": "2026-12-10",
-   "days_in_state": 0,
-   "chg_1w": -0.15,
+   "days_in_state": 1,
+   "chg_1w": -0.11,
    "detail": "20-day high 2.95%, low 2.73%, avg 2.85%",
    "rule_up": "Real 10Y ≤ 20-day high − 0.15 and below its 20-day avg",
    "rule_down": "Real 10Y ≥ 20-day low + 0.15 and above its 20-day avg",
@@ -153,13 +153,13 @@
    "group": "Macro",
    "signal": "WTI crude oil",
    "state": 1,
-   "value": 77.05,
+   "value": 77.2,
    "unit": "$",
    "as_of": "2026-12-11",
    "since": "2026-11-04",
    "days_in_state": 37,
-   "chg_1w": -6.1,
-   "detail": "50-day avg $90.36 (-14.7%)",
+   "chg_1w": -5.95,
+   "detail": "50-day avg $90.36 (-14.6%)",
    "rule_up": "More than 2% below its 50-day avg",
    "rule_down": "More than 2% above its 50-day avg",
    "rule_zero": "Within 2% of its 50-day avg"
@@ -169,12 +169,12 @@
    "group": "Stress",
    "signal": "Credit stress (HYG ÷ IEF)",
    "state": -1,
-   "value": 0.8293,
+   "value": 0.8298,
    "unit": "",
    "as_of": "2026-12-11",
    "since": "2026-12-09",
    "days_in_state": 2,
-   "chg_1w": -0.0108,
+   "chg_1w": -0.0103,
    "detail": "-4.2% vs 60-day high; deepest in 30 days -4.2%",
    "rule_up": "Fell ≥ 2% off its 60-day high within 30 days and now above its 10-day avg (healing)",
    "rule_down": "Now ≥ 2% below its 60-day high and below its 10-day avg (stress building)",
@@ -185,12 +185,12 @@
    "group": "Stress",
    "signal": "VIX spike and fade",
    "state": 1,
-   "value": 23.5,
+   "value": 23.25,
    "unit": "",
    "as_of": "2026-12-11",
    "since": "2026-11-26",
    "days_in_state": 15,
-   "chg_1w": 1.83,
+   "chg_1w": 1.58,
    "detail": "30-day peak 35.89",
    "rule_up": "30-day peak ≥ 25 and VIX ≤ 0.75 × that peak (fade)",
    "rule_down": "VIX ≥ 25 and above 0.75 × its 30-day peak (spike active)",
@@ -203,11 +203,11 @@
    "state": 0,
    "value": 0.0069,
    "unit": "% / 8h",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "since": "2026-06-20",
-   "days_in_state": 174,
-   "chg_1w": 0.0015,
-   "detail": "latest day 0.0045% per 8h",
+   "days_in_state": 175,
+   "chg_1w": -0.0001,
+   "detail": "latest day 0.0098% per 8h",
    "rule_up": "7-day avg below 0 (shorts crowded)",
    "rule_down": "7-day avg above +0.03% per 8h (froth)",
    "rule_zero": "0 to +0.03%: normal positioning"
@@ -217,13 +217,13 @@
    "group": "Crypto",
    "signal": "Stablecoin supply",
    "state": -1,
-   "value": 280.6,
+   "value": 280.9,
    "unit": "$bn",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "since": "2026-10-27",
-   "days_in_state": 45,
-   "chg_1w": 1.1,
-   "detail": "30-day change -2.65%",
+   "days_in_state": 46,
+   "chg_1w": 1.9,
+   "detail": "30-day change -2.41%",
    "rule_up": "30-day change above +1%",
    "rule_down": "30-day change below −1%",
    "rule_zero": "Between −1% and +1%"
@@ -233,13 +233,13 @@
    "group": "Crypto",
    "signal": "BTC vs 155-day average",
    "state": -1,
-   "value": 46724.0,
+   "value": 48189.0,
    "unit": "$",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "since": "2026-12-01",
-   "days_in_state": 10,
-   "chg_1w": 1366.0,
-   "detail": "155-day avg $71,596, falling",
+   "days_in_state": 11,
+   "chg_1w": 5171.0,
+   "detail": "155-day avg $71,494, falling",
    "rule_up": "Above its 155-day avg and the avg is higher than 20 days ago",
    "rule_down": "Below its 155-day avg and the avg is lower than 20 days ago",
    "rule_zero": "Price and slope disagree: trend in transition"
@@ -248,14 +248,14 @@
    "id": "cbprem",
    "group": "Crypto",
    "signal": "Coinbase premium (7-day avg)",
-   "state": -1,
-   "value": -0.04,
+   "state": 0,
+   "value": -0.013,
    "unit": "%",
-   "as_of": "2026-12-11",
-   "since": "2026-09-28",
-   "days_in_state": 74,
-   "chg_1w": 0.056,
-   "detail": "Coinbase $46,717 vs offshore $46,735",
+   "as_of": "2026-12-12",
+   "since": "2026-12-12",
+   "days_in_state": 0,
+   "chg_1w": 0.107,
+   "detail": "Coinbase $48,183 vs offshore $48,178",
    "rule_up": "7-day avg premium above +0.02%",
    "rule_down": "7-day avg premium below −0.02%",
    "rule_zero": "Within ±0.02%"
@@ -265,13 +265,13 @@
    "group": "Breadth",
    "signal": "Equal-weight vs S&P 500 (RSP ÷ SPY)",
    "state": 1,
-   "value": 0.3018,
+   "value": 0.3005,
    "unit": "",
    "as_of": "2026-12-11",
    "since": "2026-11-11",
    "days_in_state": 30,
-   "chg_1w": -0.0,
-   "detail": "50-day avg 0.2891, rising",
+   "chg_1w": -0.0014,
+   "detail": "50-day avg 0.2890, rising",
    "rule_up": "Ratio above its 50-day avg and the avg is higher than 20 days ago",
    "rule_down": "Ratio below its 50-day avg and the avg is lower than 20 days ago",
    "rule_zero": "Mixed: participation not clearly widening or narrowing"
@@ -281,13 +281,13 @@
    "group": "Flows",
    "signal": "BTC spot ETF flows (daily net)",
    "state": 0,
-   "value": -41.0,
+   "value": -197.0,
    "unit": "$m",
    "as_of": "2026-12-11",
    "since": "2026-12-10",
    "days_in_state": 1,
-   "chg_1w": 675.0,
-   "detail": "last 3 days +418, +177, -41 $m (DefiLlama)",
+   "chg_1w": 339.0,
+   "detail": "last 3 days +177, -41, -197 $m (DefiLlama)",
    "rule_up": "Last 3 US trading days all net inflow (all US spot BTC ETFs, DefiLlama)",
    "rule_down": "Last 3 US trading days all net outflow",
    "rule_zero": "Mixed days"
@@ -297,13 +297,13 @@
    "group": "India",
    "signal": "USD / INR",
    "state": 1,
-   "value": 92.32,
+   "value": 92.42,
    "unit": "₹",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "since": "2026-11-02",
-   "days_in_state": 39,
-   "chg_1w": 0.07,
-   "detail": "20-day avg ₹92.88, 50-day avg ₹94.20",
+   "days_in_state": 40,
+   "chg_1w": 0.17,
+   "detail": "20-day avg ₹92.81, 50-day avg ₹94.13",
    "rule_up": "Below its 20-day avg and the 20-day avg is below the 50-day avg",
    "rule_down": "Above its 20-day avg and the 20-day avg is above the 50-day avg",
    "rule_zero": "Short and medium trends disagree"
@@ -318,7 +318,7 @@
    "as_of": "2026-12-11",
    "since": "2026-12-03",
    "days_in_state": 8,
-   "chg_1w": -0.22,
+   "chg_1w": -0.21,
    "detail": "20-day avg 15.80 (-6%)",
    "rule_up": "Below 0.95 × its 20-day avg",
    "rule_down": "Above 1.1 × its 20-day avg",
@@ -371,7 +371,7 @@
     "price": null,
     "as_of": null,
     "verdict": "Act / hold",
-    "prepare": "Neutral",
+    "prepare": null,
     "confirmed": true,
     "rank": 5
    },
@@ -385,7 +385,7 @@
     "price": 66.37,
     "as_of": "2026-12-11",
     "verdict": "Act / hold",
-    "prepare": "Avoid",
+    "prepare": null,
     "confirmed": true,
     "rank": 6
    },
@@ -399,7 +399,7 @@
     "price": 104.37,
     "as_of": "2026-12-11",
     "verdict": "Hold size",
-    "prepare": "Neutral",
+    "prepare": null,
     "confirmed": true,
     "rank": 8
    },
@@ -413,7 +413,7 @@
     "price": 144.28,
     "as_of": "2026-12-11",
     "verdict": "Stay out",
-    "prepare": "Favour",
+    "prepare": null,
     "confirmed": true,
     "rank": 9
    },
@@ -427,7 +427,7 @@
     "price": 295.96,
     "as_of": "2026-12-11",
     "verdict": "Trim on strength",
-    "prepare": "Favour",
+    "prepare": null,
     "confirmed": true,
     "rank": 3
    },
@@ -441,7 +441,7 @@
     "price": 109.41,
     "as_of": "2026-12-11",
     "verdict": "Trim on strength",
-    "prepare": "Favour",
+    "prepare": null,
     "confirmed": true,
     "rank": 2
    },
@@ -455,7 +455,7 @@
     "price": 38.15,
     "as_of": "2026-12-11",
     "verdict": "Trim on strength",
-    "prepare": "Neutral",
+    "prepare": null,
     "confirmed": true,
     "rank": 1
    },
@@ -469,7 +469,7 @@
     "price": 91.73,
     "as_of": "2026-12-11",
     "verdict": "Trim on strength",
-    "prepare": "Avoid",
+    "prepare": null,
     "confirmed": true,
     "rank": 4
    },
@@ -483,7 +483,7 @@
     "price": 294.06,
     "as_of": "2026-12-11",
     "verdict": "Hold size",
-    "prepare": "Neutral",
+    "prepare": null,
     "confirmed": true,
     "rank": 7
    },
@@ -492,12 +492,12 @@
     "what": "Bitcoin",
     "stance": "Favour",
     "trend": "down",
-    "vs_50d": -29.99,
-    "ret_4w": -32.79,
-    "price": 4313460.86,
-    "as_of": "2026-12-11",
+    "vs_50d": -26.96,
+    "ret_4w": -26.14,
+    "price": 4453671.7,
+    "as_of": "2026-12-12",
     "verdict": "Wait for trend",
-    "prepare": "Favour",
+    "prepare": null,
     "confirmed": true,
     "rank": 10
    }
@@ -649,7 +649,7 @@
  ],
  "parked": "Option 3 (phase redesign) parked by V; to be tested later on live data the engine has not seen.",
  "backtest": {
-  "built": "2026-12-05 09:58 UTC",
+  "built": "2026-12-12 16:16 UTC",
   "episodes": [
    {
     "start": "2007-10-09",
@@ -738,13 +738,13 @@
      "name": "Warning before falls",
      "result": "4/7",
      "pass_": false,
-     "luck": 0.8365679264555669
+     "luck": 0.8367346938775511
     },
     "T2": {
      "name": "Easing near lows",
      "result": "8/8",
      "pass_": true,
-     "luck": 0.9928352098259979
+     "luck": 0.9928425357873211
     },
     "T3": {
      "name": "Phase changes per year",
@@ -818,13 +818,13 @@
      "name": "Warning before falls",
      "result": "2/4",
      "pass_": false,
-     "luck": 0.7905027932960894
+     "luck": 0.7910863509749304
     },
     "T2": {
      "name": "Easing near lows",
      "result": "4/4",
      "pass_": true,
-     "luck": 0.9887640449438202
+     "luck": 0.988795518207283
     },
     "T3": {
      "name": "Phase changes per year",
@@ -843,14 +843,14 @@
     },
     "T6": {
      "name": "Playbook cells agree with returns",
-     "result": "11/23",
+     "result": "12/23",
      "pass_": false
     },
     "T7": {
      "name": "Turn-up alarm within 40 days of the low",
      "result": "3/4",
      "pass_": null,
-     "fires_per_year": 3.8
+     "fires_per_year": 3.7
     }
    }
   },
@@ -866,35 +866,35 @@
     "Expansion": 1.54,
     "Tightening": 1.03,
     "Squeeze": 0.82,
-    "Easing": 0.32,
-    "all": 1.09
+    "Easing": 0.23,
+    "all": 1.08
    },
    "SILVERBEES": {
     "Expansion": 2.48,
     "Tightening": 1.69,
     "Squeeze": 0.04,
-    "Easing": -0.42,
-    "all": 1.29
+    "Easing": -0.58,
+    "all": 1.27
    },
    "NIFTYBEES": {
     "Expansion": 1.26,
     "Tightening": 1.2,
     "Squeeze": 0.39,
-    "Easing": 0.42,
+    "Easing": 0.45,
     "all": 0.9
    },
    "PSUBNKBEES": {
     "Expansion": 1.88,
     "Tightening": 1.81,
     "Squeeze": 0.59,
-    "Easing": 0.07,
-    "all": 1.29
+    "Easing": 0.16,
+    "all": 1.3
    },
    "ITBEES": {
     "Expansion": 1.22,
     "Tightening": 1.58,
     "Squeeze": 1.03,
-    "Easing": 0.78,
+    "Easing": 0.84,
     "all": 1.2
    },
    "CPSEETF": {
@@ -908,15 +908,15 @@
     "Expansion": 2.1,
     "Tightening": 1.7,
     "Squeeze": 1.77,
-    "Easing": 1.23,
+    "Easing": 1.2,
     "all": 1.83
    },
    "BTC": {
     "Expansion": 4.86,
     "Tightening": 8.1,
     "Squeeze": 6.64,
-    "Easing": 1.18,
-    "all": 5.59
+    "Easing": 0.69,
+    "all": 5.53
    }
   },
   "candidates": [
