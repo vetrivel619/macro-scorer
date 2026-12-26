@@ -2,7 +2,7 @@
  "product": "Macro Scorer™",
  "author": "Vetrivj",
  "version": "2.0",
- "built": "2026-12-25 08:20 UTC",
+ "built": "2026-12-26 07:57 UTC",
  "asof": "2026-12-25",
  "coverage": "12/12",
  "score": {
@@ -201,13 +201,13 @@
    "group": "Crypto",
    "signal": "BTC funding rate (7-day avg)",
    "state": 0,
-   "value": 0.0083,
+   "value": 0.0073,
    "unit": "% / 8h",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "since": "2026-06-20",
-   "days_in_state": 188,
-   "chg_1w": 0.0021,
-   "detail": "latest day 0.0098% per 8h",
+   "days_in_state": 189,
+   "chg_1w": 0.0011,
+   "detail": "latest day 0.0028% per 8h",
    "rule_up": "7-day avg below 0 (shorts crowded)",
    "rule_down": "7-day avg above +0.03% per 8h (froth)",
    "rule_zero": "0 to +0.03%: normal positioning"
@@ -217,13 +217,13 @@
    "group": "Crypto",
    "signal": "Stablecoin supply",
    "state": 0,
-   "value": 278.8,
+   "value": 279.0,
    "unit": "$bn",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "since": "2026-12-25",
-   "days_in_state": 0,
-   "chg_1w": -1.3,
-   "detail": "30-day change -1.00%",
+   "days_in_state": 1,
+   "chg_1w": 0.2,
+   "detail": "30-day change -0.85%",
    "rule_up": "30-day change above +1%",
    "rule_down": "30-day change below −1%",
    "rule_zero": "Between −1% and +1%"
@@ -233,13 +233,13 @@
    "group": "Crypto",
    "signal": "BTC vs 155-day average",
    "state": -1,
-   "value": 49639.0,
+   "value": 49152.0,
    "unit": "$",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "since": "2026-12-01",
-   "days_in_state": 24,
-   "chg_1w": 3936.0,
-   "detail": "155-day avg $69,972, falling",
+   "days_in_state": 25,
+   "chg_1w": 2105.0,
+   "detail": "155-day avg $69,877, falling",
    "rule_up": "Above its 155-day avg and the avg is higher than 20 days ago",
    "rule_down": "Below its 155-day avg and the avg is lower than 20 days ago",
    "rule_zero": "Price and slope disagree: trend in transition"
@@ -249,13 +249,13 @@
    "group": "Crypto",
    "signal": "Coinbase premium (7-day avg)",
    "state": -1,
-   "value": -0.057,
+   "value": -0.06,
    "unit": "%",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "since": "2026-12-16",
-   "days_in_state": 9,
-   "chg_1w": 0.004,
-   "detail": "Coinbase $49,618 vs offshore $49,631",
+   "days_in_state": 10,
+   "chg_1w": 0.005,
+   "detail": "Coinbase $49,164 vs offshore $49,197",
    "rule_up": "7-day avg premium above +0.02%",
    "rule_down": "7-day avg premium below −0.02%",
    "rule_zero": "Within ±0.02%"
@@ -299,9 +299,9 @@
    "state": 0,
    "value": 92.93,
    "unit": "₹",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "since": "2026-12-23",
-   "days_in_state": 2,
+   "days_in_state": 3,
    "chg_1w": 0.63,
    "detail": "20-day avg ₹92.53, 50-day avg ₹93.49",
    "rule_up": "Below its 20-day avg and the 20-day avg is below the 50-day avg",
@@ -373,31 +373,31 @@
     "verdict": "Act / hold",
     "prepare": "Neutral",
     "confirmed": false,
-    "rank": 3
+    "rank": 2
    },
    {
     "asset": "GILT5YBEES",
     "what": "Indian govt bonds, 5Y",
     "stance": "Neutral",
     "trend": "up",
-    "vs_50d": 0.74,
-    "ret_4w": 0.24,
-    "price": 66.34,
-    "as_of": "2026-12-23",
+    "vs_50d": 0.83,
+    "ret_4w": 0.38,
+    "price": 66.42,
+    "as_of": "2026-12-24",
     "verdict": "Hold size",
     "prepare": "Avoid",
     "confirmed": false,
-    "rank": 5
+    "rank": 3
    },
    {
     "asset": "GOLDBEES",
     "what": "Gold",
     "stance": "Avoid",
     "trend": "down",
-    "vs_50d": -8.08,
-    "ret_4w": 1.55,
-    "price": 101.66,
-    "as_of": "2026-12-23",
+    "vs_50d": -6.73,
+    "ret_4w": 1.83,
+    "price": 102.81,
+    "as_of": "2026-12-24",
     "verdict": "Stay out",
     "prepare": "Neutral",
     "confirmed": false,
@@ -408,94 +408,94 @@
     "what": "Silver",
     "stance": "Avoid",
     "trend": "down",
-    "vs_50d": -17.45,
-    "ret_4w": -0.77,
-    "price": 137.34,
-    "as_of": "2026-12-23",
+    "vs_50d": -14.55,
+    "ret_4w": -0.3,
+    "price": 141.05,
+    "as_of": "2026-12-24",
     "verdict": "Stay out",
     "prepare": "Favour",
     "confirmed": false,
-    "rank": 6
+    "rank": 4
    },
    {
     "asset": "NIFTYBEES",
     "what": "Nifty 50",
     "stance": "Neutral",
     "trend": "up",
-    "vs_50d": 3.75,
-    "ret_4w": -1.25,
-    "price": 290.38,
-    "as_of": "2026-12-23",
+    "vs_50d": 2.83,
+    "ret_4w": -2.3,
+    "price": 288.53,
+    "as_of": "2026-12-24",
     "verdict": "Hold size",
     "prepare": "Favour",
     "confirmed": false,
-    "rank": 7
+    "rank": 6
    },
    {
     "asset": "PSUBNKBEES",
     "what": "PSU banks",
     "stance": "Avoid",
     "trend": "up",
-    "vs_50d": 2.68,
-    "ret_4w": -4.27,
-    "price": 102.58,
-    "as_of": "2026-12-23",
+    "vs_50d": 2.82,
+    "ret_4w": -3.21,
+    "price": 103.0,
+    "as_of": "2026-12-24",
     "verdict": "Trim on strength",
     "prepare": "Favour",
     "confirmed": false,
-    "rank": 9
+    "rank": 7
    },
    {
     "asset": "ITBEES",
     "what": "Indian IT",
     "stance": "Neutral",
-    "trend": "up",
-    "vs_50d": 0.35,
-    "ret_4w": 0.53,
-    "price": 35.94,
-    "as_of": "2026-12-23",
+    "trend": "down",
+    "vs_50d": -2.09,
+    "ret_4w": -5.05,
+    "price": 35.15,
+    "as_of": "2026-12-24",
     "verdict": "Hold size",
     "prepare": "Neutral",
     "confirmed": false,
-    "rank": 2
+    "rank": 8
    },
    {
     "asset": "CPSEETF",
     "what": "Energy and PSU stocks",
     "stance": "Neutral",
     "trend": "up",
-    "vs_50d": 0.92,
-    "ret_4w": 0.3,
-    "price": 91.02,
-    "as_of": "2026-12-23",
+    "vs_50d": 0.21,
+    "ret_4w": -1.08,
+    "price": 90.45,
+    "as_of": "2026-12-24",
     "verdict": "Hold size",
     "prepare": "Avoid",
     "confirmed": false,
-    "rank": 4
+    "rank": 5
    },
    {
     "asset": "MON100",
     "what": "US Nasdaq-100",
     "stance": "Avoid",
     "trend": "down",
-    "vs_50d": -5.41,
-    "ret_4w": -3.95,
-    "price": 282.41,
-    "as_of": "2026-12-23",
+    "vs_50d": -4.78,
+    "ret_4w": -6.04,
+    "price": 283.5,
+    "as_of": "2026-12-24",
     "verdict": "Stay out",
     "prepare": "Neutral",
     "confirmed": false,
-    "rank": 8
+    "rank": 9
    },
    {
     "asset": "BTC",
     "what": "Bitcoin",
     "stance": "Avoid",
     "trend": "down",
-    "vs_50d": -12.45,
-    "ret_4w": -16.65,
-    "price": 4612966.08,
-    "as_of": "2026-12-25",
+    "vs_50d": -12.46,
+    "ret_4w": -16.71,
+    "price": 4567688.11,
+    "as_of": "2026-12-26",
     "verdict": "Stay out",
     "prepare": "Favour",
     "confirmed": false,
@@ -504,12 +504,12 @@
   ],
   "money_in": [
    "GOLDBEES",
-   "ITBEES",
-   "LIQUIDBEES"
+   "LIQUIDBEES",
+   "GILT5YBEES"
   ],
   "money_out": [
+   "ITBEES",
    "MON100",
-   "PSUBNKBEES",
    "BTC"
   ],
   "easing_order": [
@@ -535,7 +535,7 @@
    },
    {
     "asset": "ITBEES",
-    "trend_up": true
+    "trend_up": false
    }
   ],
   "cash_note": "Cash shown at about 0.5% per 4 weeks (overnight rate)."
@@ -649,7 +649,7 @@
  ],
  "parked": "Option 3 (phase redesign) parked by V; to be tested later on live data the engine has not seen.",
  "backtest": {
-  "built": "2026-12-19 07:13 UTC",
+  "built": "2026-12-26 07:58 UTC",
   "episodes": [
    {
     "start": "2007-10-09",
@@ -738,13 +738,13 @@
      "name": "Warning before falls",
      "result": "4/7",
      "pass_": false,
-     "luck": 0.836901121304791
+     "luck": 0.8370672097759674
     },
     "T2": {
      "name": "Easing near lows",
      "result": "8/8",
      "pass_": true,
-     "luck": 0.992849846782431
+     "luck": 0.9928571428571429
     },
     "T3": {
      "name": "Phase changes per year",
@@ -818,13 +818,13 @@
      "name": "Warning before falls",
      "result": "2/4",
      "pass_": false,
-     "luck": 0.7916666666666666
+     "luck": 0.7922437673130194
     },
     "T2": {
      "name": "Easing near lows",
      "result": "4/4",
      "pass_": true,
-     "luck": 0.9888268156424581
+     "luck": 0.9888579387186629
     },
     "T3": {
      "name": "Phase changes per year",
@@ -858,7 +858,7 @@
    "GILT5YBEES": {
     "Expansion": 0.54,
     "Tightening": 0.39,
-    "Squeeze": 0.93,
+    "Squeeze": 0.92,
     "Easing": 0.67,
     "all": 0.64
    },
@@ -872,9 +872,9 @@
    "SILVERBEES": {
     "Expansion": 2.48,
     "Tightening": 1.69,
-    "Squeeze": 0.04,
+    "Squeeze": 0.03,
     "Easing": -0.69,
-    "all": 1.26
+    "all": 1.25
    },
    "NIFTYBEES": {
     "Expansion": 1.26,
@@ -886,7 +886,7 @@
    "PSUBNKBEES": {
     "Expansion": 1.88,
     "Tightening": 1.81,
-    "Squeeze": 0.59,
+    "Squeeze": 0.57,
     "Easing": 0.15,
     "all": 1.29
    },
@@ -895,28 +895,28 @@
     "Tightening": 1.58,
     "Squeeze": 1.03,
     "Easing": 0.89,
-    "all": 1.21
+    "all": 1.2
    },
    "CPSEETF": {
     "Expansion": 1.99,
     "Tightening": 0.54,
     "Squeeze": 0.38,
     "Easing": 0.38,
-    "all": 1.03
+    "all": 1.02
    },
    "MON100": {
     "Expansion": 2.1,
     "Tightening": 1.7,
-    "Squeeze": 1.77,
+    "Squeeze": 1.74,
     "Easing": 1.17,
-    "all": 1.82
+    "all": 1.81
    },
    "BTC": {
     "Expansion": 4.86,
     "Tightening": 8.1,
-    "Squeeze": 6.64,
+    "Squeeze": 6.51,
     "Easing": 0.28,
-    "all": 5.47
+    "all": 5.43
    }
   },
   "candidates": [
